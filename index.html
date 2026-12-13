@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sleigh the Admin | Books by Auri</title>
+<meta name="claude:search" content="Sleigh the Admin, a free 12-day bookkeeping advent calendar for small business owners from a Perth bookkeeper. A modern luxury advent box of burgundy, black and cream drawers with gold numbers; one opens each day from 13 to 24 December with a 10-minute bookkeeping task, calculators, templates and AI prompts.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--burg:#49110b;--wine:#6b1d14;--off:#f4f1ec;--white:#fff;--ink:#1a0d0b;--gold:#c9a24b;--gold2:#ecd391;--muted:#7a6a66}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{font:16px/1.55 'DM Sans',system-ui,sans-serif;color:var(--ink);background:var(--off);overflow-x:clip}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.foil{background:linear-gradient(115deg,#a8802f 0%,#ecd391 28%,#b8913c 45%,#f6e6b4 62%,#a8802f 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+</style>
+</head>
+<body>
+<style>
+.hero{background:var(--burg);color:var(--off);padding:56px 20px 64px;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 85% 10%,rgba(236,211,145,.18),transparent 45%),radial-gradient(circle at 10% 100%,rgba(0,0,0,.35),transparent 50%)}
+.in{max-width:1120px;margin:0 auto;position:relative}
+.brand{cursor:default;user-select:none;font-weight:700;font-size:13px;letter-spacing:.04em;opacity:.85}
+.hero h1{font-family:'Fraunces',serif;font-weight:400;font-size:clamp(44px,9vw,96px);line-height:.98;margin:22px 0 18px;letter-spacing:-.02em}
+.hero h1 em{font-style:italic}
+.hero .lede{font-size:clamp(17px,2.3vw,20px);max-width:560px;margin:0;opacity:.9}
+.meta{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:30px;font-size:14px}
+.meta b{font-family:'Fraunces',serif;font-weight:600;font-size:26px;display:block;line-height:1}
+.prog{margin-top:26px;max-width:420px}
+.bar{height:6px;background:rgba(244,241,236,.18);border-radius:9px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#b8913c,#ecd391);transition:width .6s}
+.prog small{display:block;margin-top:8px;opacity:.8;font-size:13px}
+</style>
+
+
+<style>
+.box{max-width:1120px;margin:-28px auto 0;padding:0 20px;position:relative}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:170px;grid-auto-flow:dense;gap:12px;background:#2a0805;padding:12px;border-radius:20px;box-shadow:0 30px 60px -20px rgba(73,17,11,.45)}
+@media(max-width:760px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:150px;gap:10px;padding:10px}}
+.dr{position:relative;border:0;border-radius:12px;padding:16px;text-align:left;font:inherit;cursor:pointer;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between;transition:transform .25s,box-shadow .25s;isolation:isolate}
+.dr:focus-visible{outline:3px solid var(--gold2);outline-offset:2px}
+.dr.w{grid-column:span 2}.dr.t{grid-row:span 2}.dr.big{grid-column:span 2;grid-row:span 2}
+.c0{background:linear-gradient(160deg,#5a160e,#3d0e09);color:var(--off)}
+.c1{background:linear-gradient(160deg,#f7f4ef,#ebe5dc);color:var(--burg)}
+.c2{background:linear-gradient(160deg,#241412,#120807);color:var(--off)}
+.c3{background:linear-gradient(160deg,#7a2418,#55150d);color:var(--off)}
+.dr::after{content:"";position:absolute;inset:6px;border:1px solid currentColor;opacity:.14;border-radius:8px;pointer-events:none}
+.dr .n{font-family:'Fraunces',serif;font-weight:400;font-size:64px;line-height:.9;letter-spacing:-.03em}
+.dr.big .n{font-size:clamp(96px,14vw,150px)}
+.dr .top{display:flex;justify-content:space-between;align-items:flex-start;gap:8px;font-size:12px;font-weight:700;letter-spacing:.02em}
+.dr .tt{font-family:'Fraunces',serif;font-size:17px;line-height:1.2;margin-top:6px;max-width:26ch}
+.dr.big .tt{font-size:22px}
+.dr .ai{font-size:11px;font-weight:700;border:1px solid currentColor;border-radius:99px;padding:2px 8px;opacity:.8;white-space:nowrap}
+.dr:not(.lk):hover{transform:translateY(-3px);box-shadow:0 14px 28px -12px rgba(0,0,0,.5)}
+.lk{cursor:default}
+.lk .n{-webkit-text-stroke:1.2px var(--sk,#f4f1ec);color:transparent;background:none;opacity:.5}
+.c1{--sk:#49110b}
+.lk .tt{display:none}
+.lk .knob{position:absolute;right:16px;top:50%;width:26px;height:6px;border-radius:9px;background:linear-gradient(90deg,#a8802f,#ecd391,#a8802f);opacity:.75}
+.td{box-shadow:0 0 0 2px var(--gold2),0 0 40px -6px rgba(236,211,145,.6)}
+.td .rib,.td .rib2{position:absolute;background:linear-gradient(90deg,#a8802f,#ecd391 50%,#a8802f);z-index:-1;opacity:.9}
+.td .rib{left:0;right:0;top:44px;height:10px}.td .rib2{top:0;bottom:0;right:22px;width:10px;background:linear-gradient(180deg,#a8802f,#ecd391 50%,#a8802f)}
+.chip{background:linear-gradient(90deg,#b8913c,#ecd391);color:var(--ink);border-radius:99px;padding:3px 10px;font-size:11px;font-weight:700;animation:pulse 2s ease-in-out infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 6px rgba(236,211,145,.25)}}
+.dn .n{opacity:.55}
+.dr .tt{padding-right:30px}
+@media(max-width:760px){.dr .tt{font-size:15px}.dr .n{font-size:52px}.dr{padding:13px}}
+.legend{display:flex;flex-wrap:wrap;gap:8px 22px;justify-content:center;margin:18px 0 0;font-size:13px;color:var(--muted)}
+</style>
+<section class="box" aria-label="Advent calendar"><div class="night"><div class="crown"><div class="brand">Books by Auri</div><div class="presents">presents</div><h1>Sleigh the <em class="foil">Admin</em></h1><div class="orn" aria-hidden="true"><i></i><span>&#10022;</span><i></i></div><p class="tag">A 12-day advent calendar for business owners. No peeking. Well, maybe a little.</p><div class="acts"><button class="btn gold" id="todayBtn">Open today's door</button><button class="btn line" id="snd" aria-pressed="false">Sound off</button></div></div><svg class="stars" viewBox="0 0 1000 220" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><circle cx="0" cy="8" r="1.6" fill="#f4f1ec" opacity="0.4"/><circle cx="137" cy="69" r="1" fill="#f4f1ec" opacity="0.5"/><circle cx="274" cy="130" r="1" fill="#f4f1ec" opacity="0.6000000000000001"/><circle cx="411" cy="191" r="1.6" fill="#f4f1ec" opacity="0.7"/><circle cx="548" cy="52" r="1" fill="#f4f1ec" opacity="0.8"/><circle cx="685" cy="113" r="1" fill="#f4f1ec" opacity="0.4"/><circle cx="822" cy="174" r="1.6" fill="#f4f1ec" opacity="0.5"/><circle cx="959" cy="35" r="1" fill="#f4f1ec" opacity="0.6000000000000001"/><circle cx="96" cy="96" r="1" fill="#f4f1ec" opacity="0.7"/><circle cx="233" cy="157" r="1.6" fill="#f4f1ec" opacity="0.8"/><circle cx="370" cy="18" r="1" fill="#f4f1ec" opacity="0.4"/><circle cx="507" cy="79" r="1" fill="#f4f1ec" opacity="0.5"/><circle cx="644" cy="140" r="1.6" fill="#f4f1ec" opacity="0.6000000000000001"/><circle cx="781" cy="201" r="1" fill="#f4f1ec" opacity="0.7"/><circle cx="918" cy="62" r="1" fill="#f4f1ec" opacity="0.8"/><circle cx="55" cy="123" r="1.6" fill="#f4f1ec" opacity="0.4"/><circle cx="192" cy="184" r="1" fill="#f4f1ec" opacity="0.5"/><circle cx="329" cy="45" r="1" fill="#f4f1ec" opacity="0.6000000000000001"/><circle cx="466" cy="106" r="1.6" fill="#f4f1ec" opacity="0.7"/><circle cx="603" cy="167" r="1" fill="#f4f1ec" opacity="0.8"/><circle cx="740" cy="28" r="1" fill="#f4f1ec" opacity="0.4"/><circle cx="877" cy="89" r="1.6" fill="#f4f1ec" opacity="0.5"/><circle cx="14" cy="150" r="1" fill="#f4f1ec" opacity="0.6000000000000001"/><circle cx="151" cy="11" r="1" fill="#f4f1ec" opacity="0.7"/><circle cx="288" cy="72" r="1.6" fill="#f4f1ec" opacity="0.8"/><circle cx="425" cy="133" r="1" fill="#f4f1ec" opacity="0.4"/><circle cx="562" cy="194" r="1" fill="#f4f1ec" opacity="0.5"/><circle cx="699" cy="55" r="1.6" fill="#f4f1ec" opacity="0.6000000000000001"/><circle cx="836" cy="116" r="1" fill="#f4f1ec" opacity="0.7"/><circle cx="973" cy="177" r="1" fill="#f4f1ec" opacity="0.8"/><circle cx="110" cy="38" r="1.6" fill="#f4f1ec" opacity="0.4"/><circle cx="247" cy="99" r="1" fill="#f4f1ec" opacity="0.5"/><circle cx="384" cy="160" r="1" fill="#f4f1ec" opacity="0.6000000000000001"/><circle cx="521" cy="21" r="1.6" fill="#f4f1ec" opacity="0.7"/><circle cx="658" cy="82" r="1" fill="#f4f1ec" opacity="0.8"/><circle cx="795" cy="143" r="1" fill="#f4f1ec" opacity="0.4"/><circle cx="932" cy="204" r="1.6" fill="#f4f1ec" opacity="0.5"/><circle cx="69" cy="65" r="1" fill="#f4f1ec" opacity="0.6000000000000001"/><circle cx="206" cy="126" r="1" fill="#f4f1ec" opacity="0.7"/><circle cx="343" cy="187" r="1.6" fill="#f4f1ec" opacity="0.8"/><circle cx="480" cy="48" r="1" fill="#f4f1ec" opacity="0.4"/><circle cx="617" cy="109" r="1" fill="#f4f1ec" opacity="0.5"/><circle cx="754" cy="170" r="1.6" fill="#f4f1ec" opacity="0.6000000000000001"/><circle cx="891" cy="31" r="1" fill="#f4f1ec" opacity="0.7"/><circle cx="28" cy="92" r="1" fill="#f4f1ec" opacity="0.8"/><circle cx="165" cy="153" r="1.6" fill="#f4f1ec" opacity="0.4"/><circle cx="302" cy="14" r="1" fill="#f4f1ec" opacity="0.5"/><circle cx="439" cy="75" r="1" fill="#f4f1ec" opacity="0.6000000000000001"/><circle cx="576" cy="136" r="1.6" fill="#f4f1ec" opacity="0.7"/><circle cx="713" cy="197" r="1" fill="#f4f1ec" opacity="0.8"/><circle cx="850" cy="58" r="1" fill="#f4f1ec" opacity="0.4"/><circle cx="987" cy="119" r="1.6" fill="#f4f1ec" opacity="0.5"/><circle cx="124" cy="180" r="1" fill="#f4f1ec" opacity="0.6000000000000001"/><circle cx="261" cy="41" r="1" fill="#f4f1ec" opacity="0.7"/><circle cx="398" cy="102" r="1.6" fill="#f4f1ec" opacity="0.8"/><circle cx="535" cy="163" r="1" fill="#f4f1ec" opacity="0.4"/><circle cx="672" cy="24" r="1" fill="#f4f1ec" opacity="0.5"/><circle cx="809" cy="85" r="1.6" fill="#f4f1ec" opacity="0.6000000000000001"/><circle cx="946" cy="146" r="1" fill="#f4f1ec" opacity="0.7"/><circle cx="83" cy="207" r="1" fill="#f4f1ec" opacity="0.8"/><path class="moon fun" data-joke="moon" d="M880 40 a26 26 0 1 0 22 40 a20 20 0 1 1 -22 -40z" fill="#f4f1ec" style="pointer-events:all"/></svg><div id="snow" aria-hidden="true"></div><svg class="santa fun" data-joke="santa" viewBox="0 0 240 70" aria-hidden="true"><g fill="#8a5a3b"><g class="rd"><ellipse cx="150" cy="38" rx="14" ry="7"/><path d="M160 34 q4 -10 12 -8 l-2 8z"/><path d="M166 26 l-4 -8 M166 26 l4 -9" stroke="#5a2d16" stroke-width="2"/><rect x="140" y="42" width="3" height="11"/><rect x="155" y="42" width="3" height="11"/></g><g class="rd" style="animation-delay:.4s"><ellipse cx="195" cy="34" rx="14" ry="7"/><path d="M205 30 q4 -10 12 -8 l-2 8z"/><path d="M211 22 l-4 -8 M211 22 l4 -9" stroke="#5a2d16" stroke-width="2"/><rect x="185" y="38" width="3" height="11"/><rect x="200" y="38" width="3" height="11"/><circle class="nose" cx="218" cy="28" r="3.5" fill="#ff3b3b"/></g></g><path d="M100 42 L140 38 M100 44 L185 34" stroke="#ecd391" stroke-width="1"/><path d="M20 40 h70 q12 0 14 -14 l4 0 -4 22 q-2 8 -12 8 h-70z" fill="#b3122e"/><path d="M14 58 h86 q8 0 10 -6" stroke="#ecd391" stroke-width="3" fill="none"/><rect x="30" y="20" width="20" height="20" fill="#49110b"/><rect x="38" y="20" width="4" height="20" fill="#ecd391"/><circle cx="66" cy="24" r="9" fill="#f4d3b8"/><path d="M56 22 q10 -18 22 -2z" fill="#b3122e"/><circle cx="80" cy="18" r="3" fill="#fff"/><path d="M58 28 q8 10 16 0z" fill="#fff"/><rect x="56" y="32" width="20" height="10" fill="#b3122e"/></svg><div class="shoot"></div><div class="pan" id="pan"><svg id="village" role="group" aria-label="Christmas village with 12 doors"></svg></div><div class="hint" id="hint">Swipe to explore the village</div></div>
+<div class="coll"><div class="ch"><div><h2>Your collection</h2><p id="ctxt">0 of 12 unwrapped</p></div><div class="bar"><i id="pbar"></i></div></div><div class="gifts" id="gifts"></div></div></section>
+
+<style>
+.acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.btn.gold{background:linear-gradient(90deg,#b8913c,#ecd391);color:#1a0d0b}
+.btn.line{background:transparent;color:#f4f1ec;border:1px solid rgba(244,241,236,.5)}
+.pan{position:relative;overflow-x:auto;overflow-y:hidden;scrollbar-width:none;-webkit-overflow-scrolling:touch;line-height:0}
+.pan::-webkit-scrollbar{display:none}
+@media(max-width:760px){#village{width:980px!important;max-width:none}}
+.hint{display:none}
+@media(max-width:760px){.hint{display:block;position:absolute;left:50%;bottom:18px;transform:translateX(-50%);background:rgba(26,13,11,.75);color:#f4f1ec;font-size:12px;font-weight:700;padding:6px 14px;border-radius:99px;z-index:4;pointer-events:none;transition:opacity .4s;white-space:nowrap}.hint.gone{opacity:0}}
+.coll{margin-top:22px;background:#fff;border-radius:20px;padding:22px;box-shadow:0 10px 30px -18px rgba(73,17,11,.4)}
+.ch{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:12px;margin-bottom:16px}
+.ch h2{font-family:'Fraunces',serif;font-weight:400;font-size:26px;color:var(--burg);margin:0}
+.ch p{margin:2px 0 0;color:var(--muted);font-size:14px}
+.ch .bar{flex:1;min-width:160px;max-width:360px;height:6px;background:#eee6e1;border-radius:9px;overflow:hidden}
+.ch .bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#b8913c,#ecd391);transition:width .6s}
+.gifts{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:8px}
+@media(max-width:760px){.gifts{grid-template-columns:repeat(4,minmax(0,1fr))}}@media(min-width:761px){.gift.op small{display:none}}
+.gift{aspect-ratio:1;border-radius:10px;border:0;padding:6px;font:inherit;position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;overflow:hidden}
+.gift.wr{background:#49110b;cursor:default}
+.gift.wr::before,.gift.wr::after{content:"";position:absolute;background:linear-gradient(90deg,#a8802f,#ecd391,#a8802f)}
+.gift.wr::before{left:0;right:0;top:calc(50% - 4px);height:8px}.gift.wr::after{top:0;bottom:0;left:calc(50% - 4px);width:8px}
+.gift.wr span{position:relative;z-index:1;background:#49110b;color:#ecd391;font-family:'Fraunces',serif;font-size:15px;width:28px;height:28px;border-radius:50%;display:flex;align-items:center;justify-content:center}
+.gift.op{background:var(--off);cursor:pointer;color:var(--burg)}
+.gift.op b{font-family:'Fraunces',serif;font-weight:600;font-size:22px;line-height:1}
+.gift.op small{font-size:10px;font-weight:700;line-height:1.2;margin-top:4px}
+.gift.op:hover{background:#efe6dc}
+
+.bld .body{transform-box:fill-box;transform-origin:50% 100%}
+.bld:not(.st-locked):hover .body,.bld:focus-visible .body{animation:wig .5s ease-in-out;transform:none}
+@keyframes wig{25%{transform:rotate(-3deg) scale(1.04)}50%{transform:rotate(3deg) scale(1.06)}75%{transform:rotate(-1.5deg) scale(1.03)}}
+.st-today .body{animation:hop 2.4s ease-in-out infinite}
+@keyframes hop{0%,70%,100%{transform:translateY(0)}78%{transform:translateY(-10px) scaleY(1.03)}86%{transform:translateY(0) scaleY(.97)}92%{transform:translateY(-4px)}}
+.st-locked.no .body{animation:nope .45s}
+@keyframes nope{20%,60%{transform:translateX(-5px)}40%,80%{transform:translateX(5px)}}
+.rd{transform-box:fill-box;transform-origin:50% 100%;animation:nod 3s ease-in-out infinite}
+@keyframes nod{50%{transform:rotate(-4deg)}}
+.nose{animation:tw 1s ease-in-out infinite}
+.arm{transform-box:fill-box;transform-origin:0% 100%;animation:wave 1.6s ease-in-out infinite}
+@keyframes wave{50%{transform:rotate(-28deg)}}
+.santa{position:absolute;top:38px;left:-260px;width:240px;z-index:4;animation:ride 18s linear infinite;cursor:pointer}
+@keyframes ride{0%{left:-260px;transform:translateY(0) rotate(-4deg)}25%{transform:translateY(-14px) rotate(2deg)}50%{transform:translateY(6px) rotate(-3deg)}75%{transform:translateY(-10px) rotate(2deg)}100%{left:110%;transform:translateY(0) rotate(-4deg)}}
+.shoot{position:absolute;top:30px;left:70%;width:90px;height:2px;background:linear-gradient(90deg,#f4f1ec,transparent);transform:rotate(-20deg);opacity:0;animation:shoot 7s ease-in infinite 2s;pointer-events:none}
+@keyframes shoot{0%,88%{opacity:0;translate:0 0}90%{opacity:1}100%{opacity:0;translate:-260px 95px}}
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,30px);background:#1a0d0b;color:#f4f1ec;padding:12px 20px;border-radius:99px;font-weight:700;font-size:14px;opacity:0;transition:.35s;z-index:99;pointer-events:none;box-shadow:0 10px 30px rgba(0,0,0,.3);max-width:calc(100% - 32px);text-align:center}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+.gift.wr:hover{animation:wig .5s}
+.gift.pop{animation:popin .6s cubic-bezier(.3,1.6,.5,1)}
+@keyframes popin{0%{transform:scale(.5) rotate(-10deg)}100%{transform:scale(1)}}
+.bauble{animation:tw 2s ease-in-out infinite}.bauble:nth-child(2n){animation-delay:.7s}
+.tag{font-family:'Fraunces',serif;font-style:italic;color:var(--gold2);font-size:18px;margin:-6px 0 14px}
+
+.cheer{display:block;font-family:'Fraunces',serif;font-style:italic;color:var(--gold2);font-size:15px;margin-top:4px}
+.fun{cursor:pointer}
+.moon{cursor:pointer;transition:transform .3s}.moon:hover{transform:rotate(-12deg)}
+.party{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;z-index:100;background:rgba(26,13,11,.6);opacity:0;pointer-events:none;transition:.3s}
+.party.on{opacity:1;pointer-events:auto}
+.party div{background:var(--burg);color:var(--off);border-radius:20px;padding:30px 26px;text-align:center;max-width:360px;box-shadow:0 0 0 3px var(--gold2);animation:popin .6s cubic-bezier(.3,1.6,.5,1)}
+.party h3{font-family:'Fraunces',serif;font-weight:400;font-size:34px;margin:0 0 8px}
+.vibe{display:inline-block;margin-top:12px;background:#ecd391;color:#1a0d0b;border-radius:99px;padding:4px 12px;font-weight:700;font-size:13px}
+
+.box{max-width:none!important;margin:0!important;padding:0!important}
+.night{border-radius:0!important;box-shadow:none!important;padding-top:0!important;background:radial-gradient(ellipse at 50% 0%,#5a1a10 0%,#2a0805 45%,#1a0403 70%)!important}
+.night::after{content:"";position:absolute;left:0;right:0;bottom:0;height:22%;background:#f8f5f0;z-index:0}
+.pan{z-index:1}
+#village{max-width:none;margin:0}
+.crown{position:relative;z-index:5;text-align:center;color:#f4f1ec;padding:64px 20px 0}
+.crown .brand{font-size:13px;font-weight:700;letter-spacing:.06em;opacity:.85;cursor:default;user-select:none}
+.presents{font-family:'Fraunces',serif;font-style:italic;font-size:16px;opacity:.7;margin-top:2px}
+.crown h1{font-family:'Fraunces',serif;font-weight:400;font-size:clamp(48px,9vw,112px);line-height:1;letter-spacing:-.02em;margin:14px 0 0}
+.crown h1 em{font-style:italic}
+.orn{display:flex;align-items:center;justify-content:center;gap:14px;margin:18px auto 14px;color:#ecd391;max-width:320px}
+.orn i{flex:1;height:1px;background:linear-gradient(90deg,transparent,#c9a24b,transparent)}
+.crown .tag{font-family:'Fraunces',serif;font-style:italic;font-size:clamp(16px,2.2vw,20px);color:#f4f1ec;opacity:.9;margin:0 auto;max-width:560px}
+.crown .acts{justify-content:center;margin-top:24px}
+.band{background:#f8f5f0;padding:36px 20px 8px}
+.bin{max-width:1120px;margin:0 auto;display:flex;flex-wrap:wrap;gap:24px 48px;align-items:center;justify-content:space-between}
+.bin .lede{max-width:560px;margin:0;color:#3a2a28;font-size:17px}
+.bin .meta{display:flex;gap:28px;flex-wrap:wrap;color:#7a6a66;font-size:13px;margin:0}
+.bin .meta b{font-family:'Fraunces',serif;font-weight:600;font-size:30px;display:block;line-height:1;color:#49110b}
+.coll{max-width:1120px;margin:22px auto 0!important}
+.santa{top:120px!important}
+@media(max-width:760px){.crown{padding-top:44px}.santa{top:150px!important}}
+.night{position:relative;background:linear-gradient(#1f0604 0%,#3a0c07 40%,#49110b 62%,#f8f5f0 62.1%);border-radius:20px;overflow:hidden;box-shadow:0 30px 60px -20px rgba(73,17,11,.45);padding-top:70px}
+.stars{position:absolute;top:0;left:0;width:100%;height:220px;z-index:3}
+#village{position:relative;display:block;width:100%;height:auto;z-index:2}
+.bld{cursor:pointer;outline:none}.bld .body{transition:transform .25s}
+.bld:not(.st-locked):hover .body,.bld:focus-visible .body{transform:translateY(-5px)}
+.win{fill:#e8c26a;filter:drop-shadow(0 0 4px rgba(232,194,106,.9))}
+.st-locked .win{fill:#3a2a28;filter:none}
+.st-locked .body{opacity:.82}.st-locked{cursor:default}
+.halo{fill:rgba(201,162,75,.16);stroke:#c9a24b;stroke-width:2;opacity:0}
+.st-today .halo{opacity:1;animation:glow 2.2s ease-in-out infinite}
+.bld:focus-visible .halo{opacity:1}
+@keyframes glow{50%{fill:rgba(201,162,75,.32)}}
+.flag{animation:bob 1.8s ease-in-out infinite}@keyframes bob{50%{transform:translateY(-4px)}}
+.smoke circle{fill:#f4f1ec;opacity:0;animation:smoke 4s ease-out infinite}
+.smoke circle:nth-child(2){animation-delay:1.3s}.smoke circle:nth-child(3){animation-delay:2.6s}
+@keyframes smoke{0%{opacity:.5;transform:translate(0,0) scale(.6)}100%{opacity:0;transform:translate(8px,-30px) scale(1.6)}}
+.st-locked .smoke{display:none}
+.lantern{fill:#e8c26a;filter:drop-shadow(0 0 6px #e8c26a)}
+.bulb{animation:tw 1.8s ease-in-out infinite}@keyframes tw{50%{opacity:.35}}
+.vt{font-family:'DM Sans',sans-serif;font-weight:700}.vt2{font-family:'DM Sans',sans-serif;font-weight:500}
+.num{font-family:'Fraunces',serif;font-weight:600}
+#snow span{position:absolute;top:-6px;width:4px;height:4px;border-radius:50%;background:#f4f1ec;opacity:.7;animation:fall linear infinite;z-index:3;pointer-events:none}
+@keyframes fall{to{transform:translateY(900px)}}
+
+.how{max-width:1120px;margin:56px auto;padding:0 20px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+@media(max-width:760px){.how{grid-template-columns:1fr;gap:18px}}
+.how h3{font-family:'Fraunces',serif;font-weight:400;font-size:24px;color:var(--burg);margin:0 0 6px}
+.how p{margin:0;color:var(--muted)}
+.cta{background:var(--ink);color:var(--off);padding:48px 20px;text-align:center}
+.cta h2{font-family:'Fraunces',serif;font-weight:400;font-size:clamp(28px,4.5vw,42px);margin:0 0 10px}
+.cta p{opacity:.8;max-width:520px;margin:0 auto 20px}
+footer{text-align:center;padding:30px 20px 50px;color:var(--muted);font-size:13px;max-width:820px;margin:0 auto}
+footer a{color:var(--burg)}
+.btn{display:inline-block;background:var(--burg);color:#fff;border:0;border-radius:99px;padding:12px 22px;font:inherit;font-weight:700;font-size:14px;cursor:pointer;text-decoration:none;min-height:44px}
+.cta .btn{background:linear-gradient(90deg,#b8913c,#ecd391);color:var(--ink)}
+.btn.ghost{background:transparent;color:var(--burg);border:2px solid var(--burg)}
+dialog{border:0;padding:0;border-radius:18px;max-width:640px;width:calc(100% - 24px);max-height:90vh;background:var(--white);color:var(--ink)}
+dialog::backdrop{background:rgba(26,13,11,.65);backdrop-filter:blur(3px)}
+.m-head{background:var(--burg);color:var(--off);padding:24px 56px 20px 24px;position:sticky;top:0;z-index:1}
+.m-head::after{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;background:linear-gradient(90deg,#a8802f,#ecd391,#a8802f)}
+.m-kick{font-size:12px;font-weight:700;opacity:.8}
+.m-head h2{font-family:'Fraunces',serif;font-weight:400;margin:6px 0 0;font-size:28px;line-height:1.12}
+.close{position:absolute;top:14px;right:14px;background:rgba(255,255,255,.12);color:#fff;border:0;width:40px;height:40px;border-radius:50%;font-size:20px;cursor:pointer}
+.m-body{padding:22px 24px 28px}
+.why{font-family:'Fraunces',serif;font-style:italic;font-size:19px;line-height:1.4;color:var(--burg);margin:0 0 18px}
+.time{display:inline-block;font-size:12px;font-weight:700;color:var(--burg);background:#f3e7e4;padding:3px 10px;border-radius:99px;margin-bottom:12px}
+ol.steps{padding-left:0;list-style:none;counter-reset:s;margin:0 0 18px}
+ol.steps li{counter-increment:s;position:relative;padding:12px 0 12px 44px;border-bottom:1px solid #eee6e1}
+ol.steps li::before{content:counter(s);position:absolute;left:0;top:12px;width:28px;height:28px;border-radius:50%;border:1px solid var(--burg);color:var(--burg);font-family:'Fraunces',serif;display:flex;align-items:center;justify-content:center}
+ol.steps li b{display:block}
+ol.steps li span{color:var(--muted);font-size:14px}
+.tool{background:var(--off);border-radius:14px;padding:18px;margin:8px 0 16px}
+.tool h3{margin:0 0 10px;font-family:'Fraunces',serif;font-weight:600;color:var(--burg);font-size:19px}
+.tool pre{white-space:pre-wrap;font-family:inherit;background:#fff;border:1px solid #e5ddd3;border-radius:10px;padding:14px;font-size:14px;margin:0 0 10px}
+.check label{display:flex;gap:10px;align-items:flex-start;padding:7px 0;font-size:15px}
+.check input{accent-color:var(--burg);width:20px;height:20px;margin-top:1px}
+.calc label{display:block;font-size:13px;font-weight:700;margin:10px 0 4px}
+.calc input{width:100%;padding:11px;border:1px solid #d9cfc4;border-radius:10px;font:inherit;font-size:16px;background:#fff}
+.calc .out{margin-top:14px;font-size:15px}
+.calc .out b{color:var(--burg);font-family:'Fraunces',serif;font-size:24px;font-weight:600}
+table.dates{width:100%;border-collapse:collapse;font-size:14px;background:#fff;border-radius:10px;overflow:hidden}
+table.dates td{padding:10px;border-bottom:1px solid #eee;vertical-align:top}
+table.dates td:first-child{font-weight:700;color:var(--burg);white-space:nowrap}
+.note{font-size:12px;color:var(--muted);margin-top:14px}
+.cta2{margin-top:18px;padding-top:16px;border-top:1px solid #eee6e1;font-size:14px}
+.markdone{margin-top:6px}
+.disc{font-size:12px;color:var(--muted);background:#fff;border:1px solid #e5ddd3;border-radius:10px;padding:10px 12px;margin:10px 0 0}
+.ai{margin-top:18px;padding-top:16px;border-top:1px dashed #d9cfc4}
+.tool .ai h3::before{content:"";display:none;display:inline-block;font-family:'DM Sans',sans-serif;font-size:11px;font-weight:700;background:var(--burg);color:var(--off);border-radius:99px;padding:2px 9px;margin-right:8px;vertical-align:middle}
+.aip{font-size:13px;color:var(--muted);margin:0 0 10px}
+.wrapcard{background:linear-gradient(160deg,#5a160e,#2a0805);color:#fff;border-radius:16px;padding:22px;margin-top:6px}
+.wk{font-size:12px;font-weight:700;opacity:.8}
+.wb{font-family:'Fraunces',serif;font-size:44px;line-height:1.05;margin:6px 0 2px}
+.wl{margin-top:8px}.wf{margin-top:14px;font-size:12px;opacity:.7}
+.calc input[type=text]{width:100%}
+.burst{position:fixed;width:7px;height:7px;border-radius:1px;pointer-events:none;z-index:9999;animation:pop 900ms ease-out forwards}
+@keyframes pop{to{transform:translate(var(--x),var(--y)) rotate(360deg);opacity:0}}
+
+.box{max-width:none!important;margin:0!important;padding:0!important}
+.night{border-radius:0!important;box-shadow:none!important;padding-top:0!important;background:radial-gradient(ellipse at 50% 0%,#5a1a10 0%,#2a0805 45%,#1a0403 70%)!important}
+.night::after{content:"";position:absolute;left:0;right:0;bottom:0;height:22%;background:#f8f5f0;z-index:0}
+.pan{z-index:1}
+#village{max-width:none;margin:0}
+.crown{position:relative;z-index:5;text-align:center;color:#f4f1ec;padding:64px 20px 0}
+.crown .brand{font-size:13px;font-weight:700;letter-spacing:.06em;opacity:.85;cursor:default;user-select:none}
+.presents{font-family:'Fraunces',serif;font-style:italic;font-size:16px;opacity:.7;margin-top:2px}
+.crown h1{font-family:'Fraunces',serif;font-weight:400;font-size:clamp(48px,9vw,112px);line-height:1;letter-spacing:-.02em;margin:14px 0 0}
+.crown h1 em{font-style:italic}
+.orn{display:flex;align-items:center;justify-content:center;gap:14px;margin:18px auto 14px;color:#ecd391;max-width:320px}
+.orn i{flex:1;height:1px;background:linear-gradient(90deg,transparent,#c9a24b,transparent)}
+.crown .tag{font-family:'Fraunces',serif;font-style:italic;font-size:clamp(16px,2.2vw,20px);color:#f4f1ec;opacity:.9;margin:0 auto;max-width:560px}
+.crown .acts{justify-content:center;margin-top:24px}
+.band{background:#f8f5f0;padding:36px 20px 8px}
+.bin{max-width:1120px;margin:0 auto;display:flex;flex-wrap:wrap;gap:24px 48px;align-items:center;justify-content:space-between}
+.bin .lede{max-width:560px;margin:0;color:#3a2a28;font-size:17px}
+.bin .meta{display:flex;gap:28px;flex-wrap:wrap;color:#7a6a66;font-size:13px;margin:0}
+.bin .meta b{font-family:'Fraunces',serif;font-weight:600;font-size:30px;display:block;line-height:1;color:#49110b}
+.coll{max-width:1120px;margin:22px auto 0!important}
+.santa{top:120px!important}
+@media(max-width:760px){.crown{padding-top:44px}.santa{top:150px!important}}
+</style>
+<section class="band"><div class="bin"><p class="lede">Our 12-day advent calendar for business owners. Twelve little gifts for your business, one behind each door of our little village. A new door opens every day from 13 December until Christmas Eve. Each takes 10 minutes or less, and the ones you miss stay open.</p><div class="meta"><span><b>12</b>doors</span><span><b>10</b>minutes a day</span><span><b>9</b>AI helpers</span><span><b>$0</b>our gift to you</span></div></div></section>
+<section class="how">
+  <div><h3>Ten minutes, tops</h3><p>Small enough to do with a coffee, between school pick-up and dinner.</p></div>
+  <div><h3>Any software</h3><p>Xero, MYOB, QuickBooks or a spreadsheet. The steps work the same way.</p></div>
+  <div><h3>AI that does the heavy lifting</h3><p>Nine doors include a ready-to-copy prompt for Claude or ChatGPT, with guardrails built in.</p></div>
+</section>
+<section class="cta"><h2>Want the books off your plate in 2027?</h2><p>We help established businesses get their books current, connected, checked and clear, without the jargon or the judgement.</p><a class="btn" href="https://www.booksbyauri.com.au" target="_blank" rel="noopener">Book a chat with us</a></section>
+<footer>
+  Made with care by <a href="https://www.booksbyauri.com.au">Books by Auri Pty Ltd</a> (ABN 40 696 974 295), Perth bookkeeping and Registered BAS Agent (26362419).<br><br>
+  General information only. It doesn't take your circumstances into account and isn't a BAS service, tax, financial, legal or HR advice. Calculators give rough estimates from the numbers you enter and aren't BAS or tax figures. Using this calendar doesn't make Books by Auri your BAS agent or bookkeeper. Before acting, speak with your BAS agent, tax agent or HR advisor.
+</footer>
+
+<dialog id="dlg" aria-labelledby="dTitle">
+  <div class="m-head"><div class="m-kick" id="dKick"></div><h2 id="dTitle"></h2><button class="close" aria-label="Close" onclick="dlg.close()">×</button></div>
+  <div class="m-body" id="dBody"></div>
+</dialog>
+<div class="toast" id="toast" role="status"></div>
+<div class="party" id="party" role="dialog" aria-label="All doors unwrapped"><div><h3>You sleighed it!</h3><p>All 12 doors unwrapped. Your books are officially on the nice list. Now go switch off properly.</p><button class="btn gold" onclick="document.getElementById('party').classList.remove('on')">Merry Christmas!</button></div></div>
+
+<script>
+const SITE='https://www.booksbyauri.com.au';
+const DISC='<p class="disc">Estimate only. This is general information, not a BAS service or tax advice, and it doesn’t consider your circumstances. Check the numbers with your BAS agent or tax agent before you rely on them.</p>';
+const inp=(id,l,ph)=>`<label for="${id}">${l}</label><input id="${id}" type="number" min="0" inputmode="decimal" placeholder="${ph}">`;
+const DOORS=[
+{d:13,t:"Your 2026, wrapped",why:"You’ve spent all year in the weeds. Pop your head up, grab a mince pie and see how far you’ve come.",steps:[["Grab your sales figures","Your profit and loss report has them."],["Fill in the boxes","Rough numbers are fine."],["Screenshot your card","Share it, or keep it for a hard day in February."]],
+tool:`<h3>Build your wrap</h3><div class="calc">
+${inp('w1','Sales this calendar year ($)','e.g. 420000')}
+${inp('w2','Sales last calendar year ($)','e.g. 350000')}
+<label for="w3">Your best month</label><input id="w3" type="text" placeholder="e.g. October">
+<label for="w4">Your proudest moment this year</label><input id="w4" type="text" maxlength="80" placeholder="e.g. Hired our first apprentice">
+<div class="out" id="o9"></div></div><div class="ai"><h3>AI helper: explain my year in plain English</h3><p class="aip">Export your profit and loss report for this year and last year, then paste it into Claude or ChatGPT with this prompt. Remove anything private first.</p><pre id="ai2">I run a small business in Australia. Below is my profit and loss report for this year and last year.
+
+Explain it to me in plain English, like a friendly bookkeeper would, in under 300 words:
+1. What changed most between the two years, and the likely reason why.
+2. My three biggest costs, and whether any grew faster than my sales.
+3. Three questions I should ask my bookkeeper or accountant about these numbers in January.
+
+Don't give me tax advice or tell me what I can claim. If something looks unusual, tell me to check it with a professional rather than guessing.
+
+My profit and loss report:
+[paste here]</pre><button class="btn" onclick="copyTxt('ai2',this)">Copy AI prompt</button><p class="aip">AI can misread a report. Treat its answer as a starting point for a conversation with your bookkeeper, not the final word.</p></div>`},
+{d:14,t:"Chase what you’re owed before everyone logs off",why:"Santa checks his list twice. Your customers are doing their last payment runs this week, so make sure you’re on theirs.",steps:[["Run your aged receivables report","It lists who owes you, and how long they’ve owed it."],["Pick anything over 30 days","Start with the biggest amounts."],["Send the friendly nudge below","Copy it, add the details, send. Done."]],
+tool:`<h3>Copy-and-send reminder</h3><pre id="tpl2">Hi [Name],
+
+Hope the year is wrapping up well! Just a quick one before the Christmas break: invoice [number] for $[amount] is still showing as open on our side.
+
+Could you pop it into your next payment run? I’ve attached a copy to make it easy.
+
+Thanks so much, and have a lovely Christmas.
+[Your name]</pre><button class="btn" onclick="copyTxt('tpl2',this)">Copy email</button><div class="ai"><h3>AI helper: let AI write the chasers</h3><p class="aip">Paste this into Claude or ChatGPT, then add your list of overdue invoices underneath. Leave out bank details and anything private.</p><pre id="ai1">You're helping me, a small business owner in Australia, chase overdue invoices before the Christmas break.
+
+Below is my list of overdue invoices (customer, invoice number, amount, days overdue).
+
+For each customer, write a short, warm reminder email in Australian English. Match the tone to how overdue it is: friendly for under 30 days, polite but firm for 30 to 60 days, and clear about next steps for over 60 days. Keep each email under 100 words. Don't add late fees, interest or legal threats unless I ask.
+
+At the end, list the customers in the order I should contact them, biggest amount and oldest first.
+
+My overdue invoices:
+[paste your list here]</pre><button class="btn" onclick="copyTxt('ai1',this)">Copy AI prompt</button><p class="aip">Always read the emails before you send them. AI is quick, but you know your customers.</p></div>`},
+{d:15,t:"Can I afford to close?",why:"Two weeks off sounds dreamy. Then you remember wages, rent and super don’t take holidays.",steps:[["Check your bank balance today","Business accounts only."],["List what goes out before you reopen","Wages, super, rent, loans, bills due."],["Pop it into the calculator","You’ll see your buffer, or your gap, in seconds."]],
+tool:`<h3>Shutdown cash check</h3><div class="calc">
+${inp('a1','Cash in your business account today ($)','e.g. 40000')}
+${inp('a2','Money you expect to come in before you reopen ($)','e.g. 8000')}
+${inp('a3','Wages and super until you reopen ($)','e.g. 18000')}
+${inp('a4','Rent, loans and bills due until you reopen ($)','e.g. 9000')}
+${inp('a5','Money you’ve put aside for GST, BAS or tax ($)','e.g. 7000')}
+<div class="out" id="o3">Fill in the boxes to see your buffer.</div></div>${DISC}<div class="ai"><h3>AI helper: turn your bills into a shutdown cash plan</h3><p class="aip">Paste this into Claude or ChatGPT. Leave out bank details, TFNs and anything private.</p><pre id="ai3">I run a small business in Australia and I'm closing from [date] to [date].
+
+Below is my cash in the bank, the money I expect to come in, and the payments due before I reopen (wages, super, rent, loans, bills).
+
+Lay these out week by week in a simple table: money in, money out and the running balance. Flag any week where the balance gets tight, and suggest which payments I could ask to move or which invoices to chase first. Don't give me tax advice.
+
+My numbers:
+[paste here]</pre><button class="btn" onclick="copyTxt('ai3',this)">Copy AI prompt</button><p class="aip">Always read what the AI gives you before you use it.</p></div>`},
+{d:16,t:"What does that Christmas bonus really cost?",why:"Being Santa to your team is lovely. Being surprised by the real cost of it in January, less so.",steps:[["Decide the bonus amount per person","The gross amount, before tax."],["Run it through the calculator","It adds super and flags payroll tax."],["Pay it through payroll","Not as a cash gift or gift card, so it’s reported properly."]],
+tool:`<h3>Bonus cost calculator</h3><div class="calc">
+${inp('b1','Gross bonus per person ($)','e.g. 500')}
+${inp('b2','Number of staff','e.g. 4')}
+<div class="out" id="o4">Fill in the boxes to see the cost.</div></div>
+<p class="note">Super: most bonuses count as ordinary time earnings, so super at 12% applies on top. Tax withheld comes out of the bonus itself, so it doesn’t add to your cost, but your staff will take home less than the gross amount. The ATO has a calculator for the withholding. Payroll tax: if your total wages are over your state’s threshold, payroll tax applies to the bonus too.</p>${DISC}<div class="ai"><h3>AI helper: write your team's thank-you notes</h3><p class="aip">Paste this into Claude or ChatGPT. Leave out bank details, TFNs and anything private.</p><pre id="ai4">I run a small business in Australia and I'm giving my team a Christmas bonus.
+
+Write a short, warm thank-you note for each person below, in Australian English, that I can put in their card. Use the one thing I've noted about each person so it feels personal. Keep each note under 60 words, and don't mention the bonus amount.
+
+My team:
+[name: one thing they did brilliantly this year]</pre><button class="btn" onclick="copyTxt('ai4',this)">Copy AI prompt</button><p class="aip">AI can write the words, but your handwriting on the card is what they'll remember.</p></div>`},
+{d:17,t:"Pay your suppliers, safely",why:"Not every email in December comes from a good elf. Fake “our bank details have changed” emails peak this month.",steps:[["List the bills you want paid before the break","Then you know your cash need for December."],["Check any changed bank details","If a supplier emailed new details, call them on a number you already have, not the one in the email."],["Schedule the payments","Bank cut-offs get early around public holidays."]],
+tool:`<h3>Scam red flags</h3><div class="check">
+<label><input type="checkbox"> New bank details arrived by email</label>
+<label><input type="checkbox"> The email is urgent or “confidential”</label>
+<label><input type="checkbox"> The sender address is slightly off</label>
+<label><input type="checkbox"> The account name doesn’t match the business</label></div><p class="note">Ticked any? Stop and call the supplier before you pay.</p><div class="ai"><h3>AI helper: scam-check a suspicious email</h3><p class="aip">Paste this into Claude or ChatGPT. Paste the email in, but leave out bank details, TFNs and anything private.</p><pre id="ai5">Below is an email I received about paying a supplier or changing their bank details.
+
+Check it for signs of a scam. List any red flags you can see, such as urgency, changed bank details, odd sender addresses, unusual wording or requests for secrecy. Then tell me how worried I should be: low, medium or high.
+
+Whatever your answer, remind me to call the supplier on a phone number I already have before I pay anything.
+
+The email:
+[paste here]</pre><button class="btn" onclick="copyTxt('ai5',this)">Copy AI prompt</button><p class="aip">AI can miss a clever scam. A phone call to a number you already know is still the only real check.</p></div>`},
+{d:18,t:"How much can I pay myself this Christmas?",why:"You’ve been very good this year. Here’s how to pay yourself without your January self sending you a strongly worded email.",steps:[["Start with your shutdown cash check","Door 3, if you haven’t done it yet."],["Add what January will ask of you","Bills, renewals, the BAS."],["Choose a buffer you’re comfortable with","Many owners like at least a month of costs."]],
+tool:`<h3>Pay-yourself calculator</h3><div class="calc">
+${inp('p1','Cash in your business account today ($)','e.g. 40000')}
+${inp('p2','Everything going out before you reopen ($)','e.g. 27000')}
+${inp('p3','Money set aside for GST, BAS or tax ($)','e.g. 7000')}
+${inp('p4','Buffer you want to keep for January ($)','e.g. 5000')}
+<div class="out" id="o6">Fill in the boxes to see a figure.</div></div>
+<p class="note">How you pay yourself (wages, drawings or dividends) depends on your business structure, and each is treated differently for tax. Ask your tax agent which applies to you.</p>${DISC}`},
+{d:19,t:"The 10-minute tidy-up",why:"Not the sparkliest door, we’ll admit. But January-you will send a thank-you card.",steps:[["Set a 10-minute timer","Tick off what you can, leave the rest."],["Note anything you can’t place","A short list for your bookkeeper beats a guess."],["Stop when the timer goes","Seriously. It’s Christmas."]],
+tool:`<h3>Tick off what you can</h3><div class="check">
+<label><input type="checkbox"> Photograph this month’s paper receipts before they fade</label>
+<label><input type="checkbox"> Code the newest bank transactions first, while you remember them</label>
+<label><input type="checkbox"> Flag anything personal on the business card</label>
+<label><input type="checkbox"> Cancel one subscription nobody has used since winter</label>
+<label><input type="checkbox"> Check logins for staff who have left</label></div><div class="ai"><h3>AI helper: make sense of mystery transactions</h3><p class="aip">Paste this into Claude or ChatGPT. Leave out bank details, TFNs and anything private.</p><pre id="ai7">I run a small business in Australia. Below are some bank transactions I can't place.
+
+For each one, tell me what the merchant name most likely is (for example, a payment processor or a parent company), and what kind of purchase it probably was. Mark any that look like they might be personal rather than business.
+
+Don't tell me how to code them or whether GST applies. I'll pass your notes to my bookkeeper.
+
+My transactions:
+[date, description, amount]</pre><button class="btn" onclick="copyTxt('ai7',this)">Copy AI prompt</button><p class="aip">The AI is guessing from the description. Your bookkeeper makes the final call.</p></div>`},
+{d:20,t:"Plan your holiday pay runs",why:"Public holidays, early pay days and leave, all in one week. The Christmas pay run is the Grinch of the payroll year.",steps:[["Confirm pay dates over the break","Will you pay early? Tell the team in writing."],["Check public holiday entitlements","Your Award or agreement sets the rules for working and not working on public holidays."],["Book in super and STP","Super within 7 days of each payday, and STP reported each time."]],
+tool:`<h3>Closing down for the break?</h3><p style="margin:0;font-size:14px">Whether you can direct staff to take leave during a shutdown depends on their Award or agreement. That’s an employment question, so check with your HR advisor or the Fair Work Ombudsman before you decide. Once you know, your payroll person can set it up.</p>`},
+{d:21,t:"Thank your clients (and stay front of mind)",why:"A short thank-you before the break is the cheapest marketing you'll do all year.",steps:[["List your top 10 clients or customers","The ones you'd love more work from in 2027."],["Copy the message below","Make it personal with one line each."],["Send before the 23rd","Before inboxes fill with out-of-offices."]],
+tool:`<h3>Copy-and-send thank-you</h3><pre id="tpl9">Hi [Name],
+
+Just wanted to say a big thank you for working with us this year. [One line about something you did together.]
+
+We're closed from [date] and back on [date], and we're already looking forward to 2027 with you.
+
+Have a wonderful Christmas,
+[Your name]</pre><button class="btn" onclick="copyTxt('tpl9',this)">Copy message</button><div class="ai"><h3>AI helper: personalise every thank-you</h3><p class="aip">Paste this into Claude or ChatGPT with your list. Leave out anything private.</p><pre id="ai9">I run a small business in Australia. Below is a list of my best clients or customers, with one thing I remember about working with each of them this year.
+
+Write a short, warm Christmas thank-you message for each one in Australian English, under 70 words, that mentions the thing I noted so it feels personal. Don't sell anything. End each with a line about looking forward to 2027.
+
+My list:
+[name: one thing I remember]</pre><button class="btn" onclick="copyTxt('ai9',this)">Copy AI prompt</button><p class="aip">Read each one before you send it. Your clients know your voice.</p></div>`},
+{d:22,t:"The January price rise email",why:"Costs went up this year. If your prices didn’t, you’ve been quietly gifting the difference to every customer.",steps:[["Decide your new prices and start date","Give customers at least a few weeks’ notice."],["Copy the email below","Make it yours."],["Schedule it for early January","When people are planning, not panicking."]],
+tool:`<h3>Copy-and-send price update</h3><pre id="tpl10">Hi [Name],
+
+Thank you for working with us this year. It’s been a big one!
+
+From [date], our prices are changing to [new price or “the attached price list”]. Like most businesses, our costs have gone up over the past year, and this change means we can keep delivering the quality you know us for.
+
+Any work booked or quoted before [date] will stay at the current price.
+
+If you have any questions, just reply to this email. We’re looking forward to working with you in 2027.
+
+[Your name]</pre><button class="btn" onclick="copyTxt('tpl10',this)">Copy email</button><div class="ai"><h3>AI helper: tailor the price rise email</h3><p class="aip">Paste this into Claude or ChatGPT with a few details about your business.</p><pre id="ai10">I run a [type of business] in Australia and I'm putting my prices up from [date].
+
+Here are my old and new prices, and the main reasons my costs went up this year:
+[paste here]
+
+Write a short, confident email to my customers announcing the change. Keep it warm and under 150 words, explain the reason in one sentence without over-apologising, and say that anything booked before the date stays at the old price.
+
+Then write a shorter version I could send as a text message to my regular customers.</pre><button class="btn" onclick="copyTxt('ai10',this)">Copy AI prompt</button><p class="aip">Always read what the AI gives you before you use it.</p></div>`},
+{d:23,t:"An out-of-office that still gets you paid",why:"Your out-of-office is about to be your hardest-working employee. Give it a good script.",steps:[["Copy the template below","Add your dates and details."],["Include how to pay you","Bank details or a payment link from your invoice."],["Turn it on tomorrow night","Then actually close the laptop."]],
+tool:`<h3>Copy-and-paste autoreply</h3><pre id="tpl11">Hi there,
+
+Thanks for your email. We’re closed from [date] and back on [date], recharging after a big year.
+
+Need to pay an invoice? The payment link and our bank details are on the invoice itself, so you can settle it any time.
+
+For anything urgent, please call [number].
+
+Merry Christmas,
+[Your name]</pre><button class="btn" onclick="copyTxt('tpl11',this)">Copy autoreply</button>`},
+{d:24,t:"Your January cash cliff",why:"January: when the annual bills arrive all at once, like relatives at Christmas lunch. Here’s how to see them coming.",steps:[["Fill in what’s due in January and February","Leave anything blank that doesn’t apply."],["Compare it with your shutdown buffer","Door 3 has that number."],["Book an hour with your books in early January","Treat it like a client meeting."]],
+tool:`<h3>What lands in January and February</h3><div class="calc">
+${inp('c1','BAS payment, as estimated by you or your BAS agent ($)','e.g. 6000')}
+${inp('c2','Insurance renewals ($)','e.g. 2500')}
+${inp('c3','Annual software and subscriptions ($)','e.g. 1200')}
+${inp('c4','Vehicle rego and servicing ($)','e.g. 900')}
+${inp('c5','Anything else (licences, memberships, tax instalments) ($)','e.g. 1500')}
+<div class="out" id="o12">Fill in what applies to see your total.</div></div>${DISC}
+<h3 style="margin-top:18px">Key dates coming up</h3><table class="dates">
+<tr><td>Every payday</td><td>Super is now due with each pay run (Payday Super started 1 July 2026). It needs to reach the fund within 7 days of payday, so allow for bank and clearing house delays over the public holidays.</td></tr>
+<tr><td>Every payday</td><td>Report each pay run through Single Touch Payroll on or before payday, including any you run during the break.</td></tr>
+<tr><td>21 Jan 2027</td><td>December monthly BAS due (monthly lodgers).</td></tr>
+<tr><td>28 Feb 2027</td><td>October to December quarterly BAS due.</td></tr></table><p class="note">These are the standard ATO dates. If a BAS or tax agent lodges for you, your dates may be different, so check with them.</p>
+<h3 style="margin-top:18px">Want 2027 to feel different?</h3><p style="margin:0 0 12px;font-size:14px">If the books took more of your headspace this year than they should have, let’s talk in January. We help established businesses get their books current, connected, checked and clear, without the jargon or the judgement.</p><a class="btn" href="${SITE}" target="_blank" rel="noopener">Book a chat with us</a><div class="ai"><h3>AI helper: plan your first money hour of 2027</h3><p class="aip">Paste this into Claude or ChatGPT. Leave out bank details, TFNs and anything private.</p><pre id="ai12">I run a small business in Australia. Below are my rough numbers: what I have in the bank, what's due in January and February, and my average monthly sales.
+
+Help me plan a one-hour money session for my first week back:
+1. A checklist for the hour, in order.
+2. The three numbers I should watch each week this quarter.
+3. Questions to ask my bookkeeper or BAS agent about my upcoming BAS.
+
+Don't calculate my BAS or give me tax advice.
+
+My numbers:
+[paste here]</pre><button class="btn" onclick="copyTxt('ai12',this)">Copy AI prompt</button><p class="aip">Always read what the AI gives you before you use it.</p></div><div class="ai"><h3>Coming in 2027: the Books by Auri DIY Toolkit</h3><p class="aip">Liked the AI helpers? We're building a set of AI bookkeeping tools for owners who do their own books in Xero: month-end checks, uncoded transaction help and a plain-English monthly snapshot from your real numbers, with anything GST or BAS flagged for a professional. Want early access? Send us a DM with the word TOOLKIT.</p></div>`}
+];
+const v=id=>+(document.getElementById(id)?.value)||0;
+const f=n=>n.toLocaleString('en-AU',{style:'currency',currency:'AUD',maximumFractionDigits:0});
+const esc=t=>t.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const CALC={
+3(){const o=document.getElementById('o3');if(!v('a1')){o.textContent='Fill in the boxes to see your buffer.';return}const b=v('a1')+v('a2')-v('a3')-v('a4')-v('a5');o.innerHTML=b>=0?`Your buffer when you reopen: <b>${f(b)}</b><br>You look covered, with your set-asides still untouched.`:`You’re short by: <b>${f(-b)}</b><br>Worth chasing invoices (door 2) or talking to your bookkeeper before you close.`},
+4(){const o=document.getElementById('o4'),g=v('b1'),n=v('b2')||1;if(!g){o.textContent='Fill in the boxes to see the cost.';return}const s=g*.12;o.innerHTML=`Super at 12%: ${f(s)} per person<br>Cost per person: <b>${f(g+s)}</b><br>Total for ${n} ${n==1?'person':'people'}: <b>${f((g+s)*n)}</b>, plus payroll tax if it applies to you`},
+6(){const o=document.getElementById('o6');if(!v('p1')){o.textContent='Fill in the boxes to see a figure.';return}const r=v('p1')-v('p2')-v('p3')-v('p4');o.innerHTML=r>0?`You could take out up to: <b>${f(r)}</b><br>and still keep your buffer and set-asides.`:`There isn’t room right now without dipping into your buffer or set-asides. Maybe a smaller amount in late January?`},
+1(){const o=document.getElementById('o9'),a=v('w1'),b=v('w2'),m=esc(document.getElementById('w3').value.trim()),w=esc(document.getElementById('w4').value.trim());if(!a){o.innerHTML='';return}const g=b?Math.round((a-b)/b*100):null;o.innerHTML=`<div class="wrapcard"><div class="wk">My 2026, wrapped</div><div class="wb">${f(a)}</div><div>in sales this year${g!==null?` (${g>=0?'up':'down'} ${Math.abs(g)}% on last year)`:''}</div>${m?`<div class="wl">Best month: <b>${m}</b></div>`:''}${w?`<div class="wl">Proudest moment: <b>${w}</b></div>`:''}${a?`<div class="vibe">Your 2026 vibe: ${g===null?'Legend in the making':g>=30?'Absolute rocket':g>=10?'Sleighing it':g>=0?'Steady as Rudolph':'Plot twist year, onwards'}</div>`:''}<div class="wf">Sleigh the Admin · Books by Auri</div></div>`},
+12(){const o=document.getElementById('o12'),t=v('c1')+v('c2')+v('c3')+v('c4')+v('c5');o.innerHTML=t?`Coming out in January and February: <b>${f(t)}</b><br>Make sure your buffer covers it before you pay yourself.`:'Fill in what applies to see your total.'}
+};
+function C(n){CALC[n]&&CALC[n]()}
+const MONTH='Dec';
+function perthDay(){const p=new Intl.DateTimeFormat('en-AU',{timeZone:'Australia/Perth',year:'numeric',month:'numeric',day:'numeric'}).formatToParts(new Date());const g=k=>+p.find(x=>x.type===k).value;return{y:g('year'),m:g('month'),d:g('day')}}
+let tapPrev=false;try{tapPrev=sessionStorage.getItem('bba-prev')==='1'}catch(e){}
+const isPreview=()=>tapPrev||location.hash==='#preview'||new URLSearchParams(location.search).has('preview');
+function openDay(){const t=perthDay();if(isPreview())return 99;if(t.y>2026||(t.y===2026&&t.m===12&&t.d>24))return 99;if(t.y===2026&&t.m===12)return t.d;return 0}
+let done={};try{done=JSON.parse(localStorage.getItem('bba-shutdown')||'{}')}catch(e){}
+function save(){try{localStorage.setItem('bba-shutdown',JSON.stringify(done))}catch(e){}}
+const dlg=document.getElementById('dlg');
+function show(i){const x=DOORS[i],n=i+1;document.getElementById('dKick').innerHTML=`Day ${n} of 12 · ${x.d} December<span class="cheer">${CHEERS[Math.floor(Math.random()*CHEERS.length)]}</span>`;document.getElementById('dTitle').textContent=x.t;
+document.getElementById('dBody').innerHTML=`<span class="time">10 minutes or less</span><p class="why">${x.why}</p><ol class="steps">${x.steps.map(s=>`<li><b>${s[0]}</b><span>${s[1]}</span></li>`).join('')}</ol><div class="tool">${x.tool}</div>${x.note?`<p class="note">${x.note}</p>`:''}${n<12?`<div class="cta2">Want someone to stay across all of this for you? <a href="${SITE}" target="_blank" rel="noopener" style="color:var(--burg);font-weight:700">Meet Books by Auri</a></div>`:''}`;dlg.showModal();if(!done[n]){done[n]=true;save();render();const gp=document.querySelector(`.gift[data-i="${i}"]`);if(gp)gp.classList.add('pop');}jingle();document.getElementById('dBody').querySelectorAll('input').forEach(i=>i.addEventListener('input',()=>C(n)));C(n)}
+function toggle(n,el){done[n]=!done[n];save();el.textContent=done[n]?'Done ✓':'Mark as done';render()}
+function copyTxt(id,btn){const t=document.getElementById(id).innerText;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(()=>{btn.textContent='Copied!'}).catch(()=>{const r=document.createRange();r.selectNode(document.getElementById(id));getSelection().removeAllRanges();getSelection().addRange(r);btn.textContent='Selected, now copy'})}
+dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
+
+function burst(x,y){if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;const cs=['#c9a24b','#f4f1ec','#e8d3a0','#7a2a20'];for(let i=0;i<24;i++){const e=document.createElement('span');e.className='burst';e.style.left=x+'px';e.style.top=y+'px';e.style.background=cs[i%4];const a=Math.random()*Math.PI*2,r=60+Math.random()*90;e.style.setProperty('--x',Math.cos(a)*r+'px');e.style.setProperty('--y',Math.sin(a)*r+'px');document.body.appendChild(e);setTimeout(()=>e.remove(),950)}}
+const NAMES=['Wrapping Room','Post Office','Cash Cabin','Gift Workshop','Watchtower','Treat Shop','Tidy House','Pay Office','Card Shop','Market Hall','Snow Inn',"Santa's Lodge"];
+const TYPE=['tall','chalet','step','chalet','step','tall','chalet','step','tower','step','chalet','lodge'];
+const WALL=['#f4f1ec','#e9d9d2','#6b1d14','#f4f1ec','#e9d9d2','#6b1d14','#f4f1ec','#e9d9d2','#6b1d14','#f4f1ec','#e9d9d2','#f4f1ec'];
+const LAY={d:{vb:'0 0 1000 650',h:[['M0 250 Q250 205 500 240 T1000 232 V650 H0Z','#e4dbd0'],['M0 385 Q300 345 600 380 T1000 370 V650 H0Z','#eee8df'],['M0 515 Q300 490 600 512 T1000 505 V650 H0Z','#f8f5f0']],path:'M500 650 C470 545 560 470 500 405 S430 345 500 315',
+pos:[[120,265,.85],[265,252,.85],[735,252,.85],[880,265,.85],[95,445,.95],[260,435,.95],[740,435,.95],[905,445,.95],[175,600,1.02],[500,612,1.02],[825,600,1.02],[500,325,1.15]],
+pines:[[30,245,.8],[192,236,.6],[345,246,.7],[655,242,.7],[808,236,.6],[970,245,.8],[18,435,.9],[340,430,.8],[660,430,.8],[982,435,.9],[45,600,1],[310,602,.9],[690,602,.9],[955,600,1]],lan:[[430,470],[570,470],[440,585],[560,585]]},
+m:{vb:'0 0 400 880',h:[['M0 255 Q100 220 200 245 T400 238 V880 H0Z','#e4dbd0'],['M0 440 Q120 410 240 437 T400 430 V880 H0Z','#eee8df'],['M0 630 Q120 605 240 628 T400 620 V880 H0Z','#f8f5f0']],path:'M200 860 C170 780 240 720 200 640 S160 540 200 490 S240 400 200 320',
+pos:[[64,262,.74],[336,262,.74],[70,445,.78],[200,458,.78],[330,445,.78],[70,630,.78],[200,643,.78],[330,630,.78],[70,815,.78],[200,828,.78],[330,815,.78],[200,320,.92]],
+pines:[[12,250,.5],[388,250,.5],[136,440,.5],[264,440,.5],[136,628,.5],[264,628,.5],[136,812,.5],[264,812,.5]],lan:[[150,540],[250,540]]}};
+const ln='#49110b';
+function pine(x,y,s){return `<g transform="translate(${x} ${y}) scale(${s})"><polygon points="0,-78 20,-40 10,-40 26,-12 -26,-12 -10,-40 -20,-40" fill="#2f4a3a"/><path d="M-20 -40 L0 -46 L20 -40 M-26 -12 L0 -20 L26 -12" stroke="#f8f5f0" stroke-width="4" fill="none" stroke-linejoin="round"/><rect x="-3" y="-12" width="6" height="12" fill="#49110b"/></g>`}
+function shape(t,w,h){if(t==='tall')return{w:76,h:96,roof:`M-46 -96 L0 -148 L46 -96Z`,cap:`M-22 -122 L0 -148 L22 -122 L12 -124 L0 -138 L-12 -124Z`};
+if(t==='chalet')return{w:124,h:60,roof:`M-74 -58 L0 -108 L74 -58Z`,cap:`M-38 -83 L0 -108 L38 -83 L24 -86 L0 -100 L-24 -86Z`};
+if(t==='step')return{w:84,h:84,roof:`M-42 -84 V-100 H-30 V-114 H-16 V-128 H16 V-114 H30 V-100 H42 V-84Z`,cap:`M-42 -100 h12 M-30 -114 h14 M-16 -128 h32 M16 -114 h14 M30 -100 h12`,step:1};
+if(t==='tower')return{w:54,h:128,roof:`M-34 -126 L0 -184 L34 -126Z`,cap:`M-14 -160 L0 -184 L14 -160 L6 -162 L0 -174 L-6 -162Z`};
+return{w:156,h:88,roof:`M-90 -86 L0 -144 L90 -86Z`,cap:`M-44 -115 L0 -144 L44 -115 L28 -118 L0 -134 L-28 -118Z`}}
+function wins(t,S,i){const g=[];if(t==='tall')g.push([-24,-80],[8,-80],[-24,-52],[8,-52]);else if(t==='chalet')g.push([-48,-46],[30,-46]);else if(t==='step')g.push([-28,-70],[12,-70],[-8,-108,'r']);else if(t==='tower')g.push([-8,-112],[-8,-80]);else g.push([-64,-66],[-36,-66],[20,-66],[48,-66]);
+return g.map(([x,y,r])=>r?`<circle class="win" cx="${x+8}" cy="${y+6}" r="7"/>`:`<rect class="win" x="${x}" y="${y}" width="16" height="18" rx="8" ry="8"/><path d="M${x+8} ${y} v18 M${x} ${y+10} h16" stroke="${ln}" stroke-width="1.2" opacity=".5"/>`).join('')}
+function bld(i,x,y,sc,st){const n=i+1,t=TYPE[i],S=shape(t),w=S.w,h=S.h,wall=WALL[i],dark=wall==='#6b1d14',d=DOORS[i].d;
+const roofFill=dark?'#1a0d0b':'#49110b';
+let extra='';if(t==='lodge')extra=`<rect x="-20" y="-196" width="40" height="64" fill="${wall}" stroke="${ln}" stroke-width="1.5"/><path d="M-28 -194 L0 -236 L28 -194Z" fill="${roofFill}"/><path d="M-12 -218 L0 -236 L12 -218Z" fill="#fff"/><circle cx="0" cy="-166" r="13" fill="#fff" stroke="#c9a24b" stroke-width="3"/><path d="M0 -166 v-8 M0 -166 h6" stroke="${ln}" stroke-width="2"/>`;
+const chim=t==='tower'||t==='step'?'':`<rect x="${w/4}" y="${-h-40}" width="12" height="26" fill="${roofFill}"/><rect x="${w/4-2}" y="${-h-44}" width="16" height="6" fill="#fff"/><g class="smoke" transform="translate(${w/4+6} ${-h-48})"><circle r="4"/><circle r="4"/><circle r="4"/></g>`;
+const label=`<text class="vt" x="0" y="20" text-anchor="middle" font-size="12" fill="${ln}">${NAMES[i]}</text><text class="vt2" x="0" y="35" text-anchor="middle" font-size="10" fill="#8a7a74">${d} Dec</text>`;
+const flag=st==='today'?`<g class="flag"><rect x="-28" y="${-h-(t==='lodge'?150:t==='tower'?90:70)-26}" width="56" height="20" rx="10" fill="#c9a24b"/><text class="vt" x="0" y="${-h-(t==='lodge'?150:t==='tower'?90:70)-12}" text-anchor="middle" font-size="11" fill="#1a0d0b">Today</text></g>`:'';
+return `<g class="bld st-${st}" data-i="${i}" transform="translate(${x} ${y}) scale(${sc})" tabindex="${st==='locked'?-1:0}" role="button" aria-label="Door ${n}, ${NAMES[i]}, ${d} December${st==='locked'?', opens soon':''}">
+<ellipse class="halo" cx="0" cy="${-h/2-20}" rx="${w/2+30}" ry="${h/2+(t==='lodge'?110:70)}"/>
+<g class="body"><ellipse cx="0" cy="1" rx="${w/2+10}" ry="6" fill="rgba(73,17,11,.12)"/>${extra}${chim}
+<rect x="${-w/2}" y="${-h}" width="${w}" height="${h}" fill="${wall}" stroke="${ln}" stroke-width="1.5"/>
+<path d="${S.roof}" fill="${roofFill}"/>${S.step?`<path d="${S.cap}" stroke="#fff" stroke-width="5" stroke-linecap="round"/>`:`<path d="${S.cap}" fill="#fff"/><path d="${S.roof.replace('Z','')}" fill="none" stroke="#fff" stroke-width="3" opacity=".0"/>`}
+${wins(t,S,i)}
+<path d="M-12 0 V-22 A12 12 0 0 1 12 -22 V0Z" fill="${dark?'#f4f1ec':'#49110b'}"/><circle cx="0" cy="-20" r="6" fill="none" stroke="#2f4a3a" stroke-width="3"/><circle cx="0" cy="-14" r="1.6" fill="#c9a24b"/>
+<circle cx="0" cy="${-h-(t==='chalet'?16:t==='lodge'?22:14)}" r="13" fill="#fff" stroke="#c9a24b" stroke-width="2"/><text class="num" x="0" y="${-h-(t==='chalet'?16:t==='lodge'?22:14)+5}" text-anchor="middle" font-size="15" fill="${ln}">${n}</text>
+${st==='done'?`<path transform="translate(${w/2} ${-h})" d="M0 -9 L2.6 -3 L9 -2.8 L4 1.4 L5.6 8 L0 4.4 L-5.6 8 L-4 1.4 L-9 -2.8 L-2.6 -3Z" fill="#c9a24b"/>`:''}
+${label}</g>${flag}</g>`}
+let curLay='d',soundOn=false,actx=null;
+function jingle(){if(!soundOn)return;try{actx=actx||new (window.AudioContext||window.webkitAudioContext)();const t0=actx.currentTime;[1318.5,1568,2093,1760,2637].forEach((f,k)=>{[1,2.76].forEach((h,j)=>{const o=actx.createOscillator(),g=actx.createGain();o.type='sine';o.frequency.value=f*h;const t=t0+k*.09;g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(j?.04:.12,t+.005);g.gain.exponentialRampToValueAtTime(.0001,t+(j?.3:.9));o.connect(g).connect(actx.destination);o.start(t);o.stop(t+1)})})}catch(e){}}
+function house(x,y,s,c,r){return `<g transform="translate(${x} ${y}) scale(${s})" opacity=".9"><rect x="-26" y="-34" width="52" height="34" fill="${c}"/><path d="M-32 -32 L0 -62 L32 -32Z" fill="${r}"/><path d="M-14 -49 L0 -62 L14 -49Z" fill="#fff"/><rect class="win" x="-16" y="-24" width="10" height="11" rx="5"/><rect class="win" x="6" y="-24" width="10" height="11" rx="5"/></g>`}
+function bigTree(x,y,s){const bb=0;const b=[[-14,-60,'#b3122e'],[12,-74,'#ecd391'],[-22,-30,'#ecd391'],[20,-38,'#b3122e'],[0,-46,'#fff'],[-6,-92,'#b3122e'],[8,-18,'#fff'],[-28,-12,'#b3122e'],[28,-12,'#ecd391']];return `<g class="fun" data-joke="tree" transform="translate(${x} ${y}) scale(${s})"><polygon points="0,-128 22,-90 12,-90 34,-52 20,-52 44,-10 -44,-10 -20,-52 -34,-52 -12,-90 -22,-90" fill="#2f4a3a"/><path d="M-30 -70 Q0 -58 28 -78 M-38 -34 Q0 -20 38 -44" stroke="#ecd391" stroke-width="1.5" fill="none" stroke-dasharray="2 4"/>${b.map(([a,c,col])=>`<circle class="bauble" cx="${a}" cy="${c}" r="4" fill="${col}"/>`).join('')}<path d="M0 -142 l4 9 10 1 -8 6 3 10 -9 -6 -9 6 3 -10 -8 -6 10 -1z" fill="#ecd391" class="lantern"/><rect x="-6" y="-10" width="12" height="12" fill="#49110b"/><rect x="-40" y="-2" width="20" height="14" fill="#b3122e"/><rect x="-32" y="-2" width="4" height="14" fill="#ecd391"/><rect x="18" y="-6" width="24" height="18" fill="#f4f1ec" stroke="#49110b"/><rect x="28" y="-6" width="4" height="18" fill="#b3122e"/></g>`}
+function snowman(x,y,s){return `<g class="fun" data-joke="snowman" transform="translate(${x} ${y}) scale(${s})"><circle cy="-16" r="16" fill="#fff" stroke="#e4dbd0"/><circle cy="-42" r="11" fill="#fff" stroke="#e4dbd0"/><rect x="-9" y="-57" width="18" height="5" fill="#1a0d0b"/><rect x="-6" y="-68" width="12" height="12" fill="#1a0d0b"/><path d="M0 -42 l9 2 -9 2z" fill="#e8823a"/><path d="M-11 -33 h22" stroke="#b3122e" stroke-width="5"/><path d="M8 -33 v12" stroke="#b3122e" stroke-width="5"/><path class="arm" d="M10 -38 l16 -12 M22 -47 l4 -6 M22 -47 l6 1" stroke="#5a2d16" stroke-width="2.5" fill="none"/><circle cx="-4" cy="-45" r="1.4"/><circle cx="4" cy="-45" r="1.4"/></g>`}
+function reindeer(x,y,s,f){return `<g transform="translate(${x} ${y}) scale(${f?-s:s} ${s})" fill="#8a5a3b"><g class="rd"><ellipse cx="0" cy="-22" rx="18" ry="9"/><rect x="-13" y="-16" width="3.5" height="16"/><rect x="-5" y="-16" width="3.5" height="16"/><rect x="5" y="-16" width="3.5" height="16"/><rect x="12" y="-16" width="3.5" height="16"/><path d="M14 -26 q4 -14 14 -12 l-2 10z"/><path d="M22 -38 l-6 -10 M22 -38 l4 -11 M19 -44 l-7 -3 M24 -45 l6 -4" stroke="#5a2d16" stroke-width="2.2" fill="none"/><circle class="nose" cx="29" cy="-30" r="3" fill="#d62b2b"/><path d="M-6 -30 h14" stroke="#b3122e" stroke-width="3"/><circle cx="1" cy="-27" r="2" fill="#ecd391"/></g></g>`}
+function fence(x,y,n){let o='';for(let k=0;k<n;k++)o+=`<rect x="${x+k*12}" y="${y-18}" width="5" height="18" rx="2" fill="#8a5a3b"/><path d="M${x+k*12} ${y-18} h5" stroke="#fff" stroke-width="3"/>`;return o+`<path d="M${x-3} ${y-12} h${n*12} M${x-3} ${y-5} h${n*12}" stroke="#8a5a3b" stroke-width="3"/>`}
+function lights(x1,y1,x2,y2,dip){const cs=['#ecd391','#b3122e','#f4f1ec','#2f7a4d'];let o=`<path d="M${x1} ${y1} Q${(x1+x2)/2} ${Math.max(y1,y2)+dip} ${x2} ${y2}" stroke="#1a0d0b" stroke-width="1.2" fill="none"/>`;for(let k=1;k<12;k++){const t=k/12,xx=(1-t)**2*x1+2*(1-t)*t*(x1+x2)/2+t*t*x2,yy=(1-t)**2*y1+2*(1-t)*t*(Math.max(y1,y2)+dip)+t*t*y2;o+=`<circle class="bulb" cx="${xx}" cy="${yy+3}" r="3.2" fill="${cs[k%4]}" style="animation-delay:${(k%3)*.5}s"/>`}return o}
+function render(){const today=openDay(),L=LAY.d;const v=document.getElementById('village');v.setAttribute('viewBox',L.vb);
+const st=i=>{const x=DOORS[i];return x.d>today?'locked':x.d===today?'today':done[i+1]?'done':'open'};
+const order=DOORS.map((_,i)=>i).sort((a,b)=>L.pos[a][1]-L.pos[b][1]);
+const fill=[[45,222,.7],[185,212,.6],[330,218,.65],[395,206,.55],[612,206,.55],[672,218,.65],[812,212,.6],[955,222,.7]].map(([x,y,sc],k)=>house(x,y,sc,['#f4f1ec','#e9d9d2','#6b1d14'][k%3],k%3==2?'#1a0d0b':'#49110b')).join('');
+v.innerHTML=L.h.map(p=>`<path d="${p[0]}" fill="${p[1]}"/>`).join('')+fill+`<path d="${L.path}" fill="none" stroke="#e4dbd0" stroke-width="22" stroke-linecap="round"/><path d="${L.path}" fill="none" stroke="#c9a24b" stroke-width="2" stroke-dasharray="1 12" stroke-linecap="round" opacity=".8"/>`
++L.pines.map(p=>pine(...p)).join('')+L.lan.map(p=>`<g transform="translate(${p[0]} ${p[1]})"><rect x="-1.5" y="-30" width="3" height="30" fill="#49110b"/><circle class="lantern" cy="-34" r="5"/></g>`).join('')
++lights(160,196,340,190,26)+lights(660,190,840,196,26)
++fence(20,500,6)+fence(900,500,7)+fence(395,640,4)+fence(560,640,4)
++order.map(i=>bld(i,...L.pos[i],st(i))).join('')
++bigTree(372,600,1.05)+snowman(640,598,.9)+snowman(40,648,.75)+reindeer(700,640,.9,false)+reindeer(745,648,.8,true);
+const dc=DOORS.filter((x,i)=>done[i+1]).length;document.getElementById('pbar').style.width=(dc/12*100)+'%';document.getElementById('ctxt').textContent=`${dc} of 12 unwrapped`;
+document.getElementById('gifts').innerHTML=DOORS.map((x,i)=>done[i+1]&&x.d<=today?`<button class="gift op" data-i="${i}" aria-label="Reopen door ${i+1}: ${x.t}"><b>${i+1}</b><small>${NAMES[i]}</small></button>`:`<div class="gift wr" aria-label="Door ${i+1}, not unwrapped yet"><span>${i+1}</span></div>`).join('');
+const tb=document.getElementById('todayBtn'),ti=DOORS.findIndex(x=>x.d===today);tb.style.display=today>=13&&today<99||ti>=0?'':'';tb.textContent=ti>=0?"Open today's door":'Open the latest door'}
+
+const QUIPS=["No peeking! This one opens on {d} December.","Nice try. Come back on {d} December.","Patience, elf. {d} December.","Still being wrapped. Opens {d} December."];
+let tt;function toast(m){const t=document.getElementById('toast');t.textContent=m;t.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>t.classList.remove('on'),2200)}
+function act(g){const i=+g.dataset.i;if(g.classList.contains('st-locked')){g.classList.remove('no');void g.getBBox();g.classList.add('no');toast(QUIPS[i%QUIPS.length].replace('{d}',DOORS[i].d));return}const r=g.getBoundingClientRect();burst(r.left+r.width/2,r.top+r.height/2);setTimeout(()=>show(i),220)}
+{const v=document.getElementById('village');v.addEventListener('click',e=>{const g=e.target.closest('.bld');if(g)act(g)});v.addEventListener('keydown',e=>{const g=e.target.closest('.bld');if(g&&(e.key==='Enter'||e.key===' ')){e.preventDefault();act(g)}});
+document.getElementById('gifts').addEventListener('click',e=>{const b=e.target.closest('.gift.op');if(b)show(+b.dataset.i)});
+document.getElementById('todayBtn').addEventListener('click',()=>{const today=openDay();let i=DOORS.findIndex(x=>x.d===today);if(i<0){i=-1;DOORS.forEach((x,k)=>{if(x.d<=today)i=k})}if(i<0)return;const g=document.querySelector(`.bld[data-i="${i}"]`);if(g){g.scrollIntoView({behavior:'smooth',block:'center',inline:'center'});setTimeout(()=>act(g),450)}});
+const sb=document.getElementById('snd');sb.addEventListener('click',()=>{soundOn=!soundOn;sb.textContent=soundOn?'Sound on':'Sound off';sb.setAttribute('aria-pressed',soundOn);jingle()});
+const pan=document.getElementById('pan'),hint=document.getElementById('hint');pan.addEventListener('scroll',()=>hint.classList.add('gone'),{once:true});
+requestAnimationFrame(()=>{if(pan.scrollWidth>pan.clientWidth){const today=openDay();let i=DOORS.findIndex(x=>x.d===today);if(i<0)i=11;const g=document.querySelector(`.bld[data-i="${i}"]`);if(g){const r=g.getBoundingClientRect(),pr=pan.getBoundingClientRect();pan.scrollLeft+=r.left-pr.left-pr.width/2+r.width/2}}})}
+{let c=0,t;const br=document.querySelector('.brand');br.addEventListener('click',()=>{c++;clearTimeout(t);t=setTimeout(()=>c=0,1500);if(c>=5){c=0;tapPrev=!tapPrev;try{sessionStorage.setItem('bba-prev',tapPrev?'1':'0')}catch(e){}br.textContent=tapPrev?'Books by Auri \u00b7 review mode':'Books by Auri';render()}})}
+{const sn=document.getElementById('snow');if(sn&&!matchMedia('(prefers-reduced-motion:reduce)').matches)for(let i=0;i<34;i++){const e=document.createElement('span');e.style.left=Math.random()*100+'%';e.style.animationDuration=(9+Math.random()*9)+'s';e.style.animationDelay=(-Math.random()*15)+'s';const z=2+Math.random()*3;e.style.width=e.style.height=z+'px';sn.appendChild(e)}}
+
+const JOKES={moon:["The moon is reconciled. Unlike some bank feeds we know.","Even the moon takes a break over Christmas. So should you."],snowman:["Frosty says: keep your receipts. They melt faster than he does.","This snowman has never missed a BAS deadline. Be like the snowman."],tree:["Our tree is perfectly balanced. Your balance sheet can be too.","Fun fact: this tree has zero uncoded transactions."],santa:["Santa's delivering 12 doors of admin help. No chimney required.","Ho ho ho! Even Santa has a list. Door 2 helps you chase yours."]};
+const CHEERS=["Ooh, a good one.","Unwrapped!","Fresh out of the workshop.","Santa's elves approved this one.","Your future self says thanks.","Another one off the list."];
+{document.addEventListener('click',e=>{const f=e.target.closest('.fun');if(!f||e.target.closest('.bld'))return;const j=JOKES[f.dataset.joke];if(j){toast(j[Math.floor(Math.random()*j.length)]);jingle()}})}
+{let shown=false;try{shown=localStorage.getItem('bba-party')==='1'}catch(e){}dlg.addEventListener('close',()=>{if(!shown&&DOORS.every((_,k)=>done[k+1])){shown=true;try{localStorage.setItem('bba-party','1')}catch(e){}document.getElementById('party').classList.add('on');for(let q=0;q<4;q++)setTimeout(()=>burst(innerWidth*(.2+.2*q),innerHeight*.4),q*200)}})}
+addEventListener('hashchange',render);
+render();
+
+</script>
+</body>
+</html>
