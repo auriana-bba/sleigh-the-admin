@@ -185,7 +185,7 @@ body{font:16px/1.55 'DM Sans',system-ui,sans-serif;color:var(--ink);background:v
 .gbox h2{font-family:'Fraunces',serif;font-weight:400;font-size:44px;line-height:1;color:#49110b;margin:8px 0 12px}
 .gsub{color:#3a2a28;margin:0 0 16px}
 .gform{text-align:left;background:#fff;border-radius:14px;padding:10px;min-height:200px}
-.gsmall{font-size:12px;color:#7a6a66;margin:14px 0 0}
+.gsmall{font-size:12px;color:#7a6a66;margin:14px 0 0}.gsmall a{color:#49110b}
 .glink{background:none;border:0;color:#49110b;text-decoration:underline;font:inherit;font-size:12px;cursor:pointer;padding:6px}
 body.locked{overflow:hidden}
 .how{max-width:1120px;margin:56px auto;padding:0 20px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
@@ -237,7 +237,7 @@ table.dates td:first-child{font-weight:700;color:var(--burg);white-space:nowrap}
 .wrapcard{background:linear-gradient(160deg,#5a160e,#2a0805);color:#fff;border-radius:16px;padding:22px;margin-top:6px}
 .wk{font-size:12px;font-weight:700;opacity:.8}
 .wb{font-family:'Fraunces',serif;font-size:44px;line-height:1.05;margin:6px 0 2px}
-.wl{margin-top:8px}.wf{margin-top:14px;font-size:12px;opacity:.7}
+.wl{margin-top:8px}.wrapcard b{color:#ecd391!important;font-family:inherit!important;font-size:inherit!important}.wf{margin-top:14px;font-size:12px;opacity:.7}
 .calc input[type=text]{width:100%}
 .burst{position:fixed;width:7px;height:7px;border-radius:1px;pointer-events:none;z-index:9999;animation:pop 900ms ease-out forwards}
 @keyframes pop{to{transform:translate(var(--x),var(--y)) rotate(360deg);opacity:0}}
@@ -286,7 +286,7 @@ table.dates td:first-child{font-weight:700;color:var(--burg);white-space:nowrap}
 <h2 id="gTitle">Sleigh the <em class="foil">Admin</em></h2>
 <p class="gsub">Your free 12-day advent calendar. Pop your email in to unlock the village, and we'll give you a nudge when each new door opens.</p>
 <div class="gform"><script src="https://js-ap1.hsforms.net/forms/embed/442153631.js" defer></script><div class="hs-form-frame" data-region="ap1" data-form-id="0a4ab6eb-71bd-4ec1-a928-c58cfc6070a3" data-portal-id="442153631"></div></div>
-<p class="gsmall">No spam, unsubscribe any time. <button type="button" class="glink" id="gAlready">Already signed up? Open the village</button></p>
+<p class="gsmall">By signing up, you agree to receive emails from Books by Auri, including a reminder when each new door opens and a few bookkeeping tips in January. Unsubscribe any time. Read our <a href="https://booksbyauri.com.au/privacy-policy" target="_blank" rel="noopener">privacy policy</a>.</p>
 </div></div>
 <div class="toast" id="toast" role="status"></div>
 <div class="party" id="party" role="dialog" aria-label="All doors unwrapped"><div><h3>You sleighed it!</h3><p>All 12 doors unwrapped. Your books are officially on the nice list. Now go switch off properly.</p><button class="btn gold" onclick="document.getElementById('party').classList.remove('on')">Merry Christmas!</button></div></div>
@@ -567,7 +567,7 @@ const unlock=()=>{try{localStorage.setItem('bba-unlocked','1')}catch(e){}g.class
 if(!ok&&!isPreview()){g.classList.add('on');document.body.classList.add('locked')}
 addEventListener('message',e=>{const d=e.data;if(d&&((d.type==='hsFormCallback'&&(d.eventName==='onFormSubmitted'||d.eventName==='onFormSubmit'))||(typeof d==='string'&&d.includes('submission:success'))))setTimeout(unlock,1200)});
 addEventListener('hs-form-event:on-submission:success',()=>setTimeout(unlock,1200));
-document.getElementById('gAlready').addEventListener('click',unlock)}
+}
 addEventListener('hashchange',render);
 render();
 
