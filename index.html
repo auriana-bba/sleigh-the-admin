@@ -233,7 +233,7 @@ table.dates td:first-child{font-weight:700;color:var(--burg);white-space:nowrap}
 .disc{font-size:12px;color:var(--muted);background:#fff;border:1px solid #e5ddd3;border-radius:10px;padding:10px 12px;margin:10px 0 0}
 .ai{margin-top:18px;padding-top:16px;border-top:1px dashed #d9cfc4}
 .tool .ai h3::before{content:"";display:none;display:inline-block;font-family:'DM Sans',sans-serif;font-size:11px;font-weight:700;background:var(--burg);color:var(--off);border-radius:99px;padding:2px 9px;margin-right:8px;vertical-align:middle}
-.aip{font-size:13px;color:var(--muted);margin:0 0 10px}
+.aisafe{font-size:12px;background:#f3e7e4;border-left:3px solid #49110b;border-radius:6px;padding:8px 10px;margin:0 0 10px;color:#3a2a28}.aip{font-size:13px;color:var(--muted);margin:0 0 10px}
 .wrapcard{background:linear-gradient(160deg,#5a160e,#2a0805);color:#fff;border-radius:16px;padding:22px;margin-top:6px}
 .wk{font-size:12px;font-weight:700;opacity:.8}
 .wb{font-family:'Fraunces',serif;font-size:44px;line-height:1.05;margin:6px 0 2px}
@@ -302,7 +302,7 @@ ${inp('w1','Sales this calendar year ($)','e.g. 420000')}
 ${inp('w2','Sales last calendar year ($)','e.g. 350000')}
 <label for="w3">Your best month</label><input id="w3" type="text" placeholder="e.g. October">
 <label for="w4">Your proudest moment this year</label><input id="w4" type="text" maxlength="80" placeholder="e.g. Hired our first apprentice">
-<div class="out" id="o9"></div></div><div class="ai"><h3>AI helper: explain my year in plain English</h3><p class="aip">Export your profit and loss report for this year and last year, then paste it into Claude or ChatGPT with this prompt. Remove anything private first.</p><pre id="ai2">I run a small business in Australia. Below is my profit and loss report for this year and last year.
+<div class="out" id="o9"></div></div><div class="ai"><h3>AI helper: explain my year in plain English</h3><p class="aisafe"><b>Before you paste anything:</b> check your AI tool\u2019s privacy settings. Some plans can use your chats to improve the AI unless you turn that off, so switch it off or use a business plan for business information. Never paste TFNs, bank or card numbers, passwords, or your customers\u2019 personal details.</p><p class="aip">Export your profit and loss report for this year and last year, then paste it into Claude or ChatGPT with this prompt. Remove anything private first.</p><pre id="ai2">I run a small business in Australia. Below is my profit and loss report for this year and last year.
 
 Explain it to me in plain English, like a friendly bookkeeper would, in under 300 words:
 1. What changed most between the two years, and the likely reason why.
@@ -321,7 +321,7 @@ Hope the year is wrapping up well! Just a quick one before the Christmas break: 
 Could you pop it into your next payment run? I’ve attached a copy to make it easy.
 
 Thanks so much, and have a lovely Christmas.
-[Your name]</pre><button class="btn" onclick="copyTxt('tpl2',this)">Copy email</button><div class="ai"><h3>AI helper: let AI write the chasers</h3><p class="aip">Paste this into Claude or ChatGPT, then add your list of overdue invoices underneath. Leave out bank details and anything private.</p><pre id="ai1">You're helping me, a small business owner in Australia, chase overdue invoices before the Christmas break.
+[Your name]</pre><button class="btn" onclick="copyTxt('tpl2',this)">Copy email</button><div class="ai"><h3>AI helper: let AI write the chasers</h3><p class="aisafe"><b>Before you paste anything:</b> check your AI tool\u2019s privacy settings. Some plans can use your chats to improve the AI unless you turn that off, so switch it off or use a business plan for business information. Never paste TFNs, bank or card numbers, passwords, or your customers\u2019 personal details.</p><p class="aip">Paste this into Claude or ChatGPT, then add your list of overdue invoices underneath. Leave out bank details and anything private.</p><pre id="ai1">You're helping me, a small business owner in Australia, chase overdue invoices before the Christmas break.
 
 Below is my list of overdue invoices (customer, invoice number, amount, days overdue).
 
@@ -338,7 +338,7 @@ ${inp('a2','Money you expect to come in before you reopen ($)','e.g. 8000')}
 ${inp('a3','Wages and super until you reopen ($)','e.g. 18000')}
 ${inp('a4','Rent, loans and bills due until you reopen ($)','e.g. 9000')}
 ${inp('a5','Money you’ve put aside for GST, BAS or tax ($)','e.g. 7000')}
-<div class="out" id="o3">Fill in the boxes to see your buffer.</div></div>${DISC}<div class="ai"><h3>AI helper: turn your bills into a shutdown cash plan</h3><p class="aip">Paste this into Claude or ChatGPT. Leave out bank details, TFNs and anything private.</p><pre id="ai3">I run a small business in Australia and I'm closing from [date] to [date].
+<div class="out" id="o3">Fill in the boxes to see your buffer.</div></div>${DISC}<div class="ai"><h3>AI helper: turn your bills into a shutdown cash plan</h3><p class="aisafe"><b>Before you paste anything:</b> check your AI tool\u2019s privacy settings. Some plans can use your chats to improve the AI unless you turn that off, so switch it off or use a business plan for business information. Never paste TFNs, bank or card numbers, passwords, or your customers\u2019 personal details.</p><p class="aip">Paste this into Claude or ChatGPT. Leave out bank details, TFNs and anything private.</p><pre id="ai3">I run a small business in Australia and I'm closing from [date] to [date].
 
 Below is my cash in the bank, the money I expect to come in, and the payments due before I reopen (wages, super, rent, loans, bills).
 
@@ -351,7 +351,7 @@ tool:`<h3>Bonus cost calculator</h3><div class="calc">
 ${inp('b1','Gross bonus per person ($)','e.g. 500')}
 ${inp('b2','Number of staff','e.g. 4')}
 <div class="out" id="o4">Fill in the boxes to see the cost.</div></div>
-<p class="note">Super: most bonuses count as ordinary time earnings, so super at 12% applies on top. Tax withheld comes out of the bonus itself, so it doesn’t add to your cost, but your staff will take home less than the gross amount. The ATO has a calculator for the withholding. Payroll tax: if your total wages are over your state’s threshold, payroll tax applies to the bonus too.</p>${DISC}<div class="ai"><h3>AI helper: write your team's thank-you notes</h3><p class="aip">Paste this into Claude or ChatGPT. Leave out bank details, TFNs and anything private.</p><pre id="ai4">I run a small business in Australia and I'm giving my team a Christmas bonus.
+<p class="note">Super: most bonuses count as ordinary time earnings, so super at 12% applies on top. Tax withheld comes out of the bonus itself, so it doesn’t add to your cost, but your staff will take home less than the gross amount. The ATO has a calculator for the withholding. Payroll tax: if your total wages are over your state’s threshold, payroll tax applies to the bonus too.</p>${DISC}<div class="ai"><h3>AI helper: write your team's thank-you notes</h3><p class="aisafe"><b>Before you paste anything:</b> check your AI tool\u2019s privacy settings. Some plans can use your chats to improve the AI unless you turn that off, so switch it off or use a business plan for business information. Never paste TFNs, bank or card numbers, passwords, or your customers\u2019 personal details.</p><p class="aip">Paste this into Claude or ChatGPT. Leave out bank details, TFNs and anything private.</p><pre id="ai4">I run a small business in Australia and I'm giving my team a Christmas bonus.
 
 Write a short, warm thank-you note for each person below, in Australian English, that I can put in their card. Use the one thing I've noted about each person so it feels personal. Keep each note under 60 words, and don't mention the bonus amount.
 
@@ -362,7 +362,7 @@ tool:`<h3>Scam red flags</h3><div class="check">
 <label><input type="checkbox"> New bank details arrived by email</label>
 <label><input type="checkbox"> The email is urgent or “confidential”</label>
 <label><input type="checkbox"> The sender address is slightly off</label>
-<label><input type="checkbox"> The account name doesn’t match the business</label></div><p class="note">Ticked any? Stop and call the supplier before you pay.</p><div class="ai"><h3>AI helper: scam-check a suspicious email</h3><p class="aip">Paste this into Claude or ChatGPT. Paste the email in, but leave out bank details, TFNs and anything private.</p><pre id="ai5">Below is an email I received about paying a supplier or changing their bank details.
+<label><input type="checkbox"> The account name doesn’t match the business</label></div><p class="note">Ticked any? Stop and call the supplier before you pay.</p><div class="ai"><h3>AI helper: scam-check a suspicious email</h3><p class="aisafe"><b>Before you paste anything:</b> check your AI tool\u2019s privacy settings. Some plans can use your chats to improve the AI unless you turn that off, so switch it off or use a business plan for business information. Never paste TFNs, bank or card numbers, passwords, or your customers\u2019 personal details.</p><p class="aip">Paste this into Claude or ChatGPT. Paste the email in, but leave out bank details, TFNs and anything private.</p><pre id="ai5">Below is an email I received about paying a supplier or changing their bank details.
 
 Check it for signs of a scam. List any red flags you can see, such as urgency, changed bank details, odd sender addresses, unusual wording or requests for secrecy. Then tell me how worried I should be: low, medium or high.
 
@@ -384,7 +384,7 @@ tool:`<h3>Tick off what you can</h3><div class="check">
 <label><input type="checkbox"> Code the newest bank transactions first, while you remember them</label>
 <label><input type="checkbox"> Flag anything personal on the business card</label>
 <label><input type="checkbox"> Cancel one subscription nobody has used since winter</label>
-<label><input type="checkbox"> Check logins for staff who have left</label></div><div class="ai"><h3>AI helper: make sense of mystery transactions</h3><p class="aip">Paste this into Claude or ChatGPT. Leave out bank details, TFNs and anything private.</p><pre id="ai7">I run a small business in Australia. Below are some bank transactions I can't place.
+<label><input type="checkbox"> Check logins for staff who have left</label></div><div class="ai"><h3>AI helper: make sense of mystery transactions</h3><p class="aisafe"><b>Before you paste anything:</b> check your AI tool\u2019s privacy settings. Some plans can use your chats to improve the AI unless you turn that off, so switch it off or use a business plan for business information. Never paste TFNs, bank or card numbers, passwords, or your customers\u2019 personal details.</p><p class="aip">Paste this into Claude or ChatGPT. Leave out bank details, TFNs and anything private.</p><pre id="ai7">I run a small business in Australia. Below are some bank transactions I can't place.
 
 For each one, tell me what the merchant name most likely is (for example, a payment processor or a parent company), and what kind of purchase it probably was. Mark any that look like they might be personal rather than business.
 
@@ -402,7 +402,7 @@ Just wanted to say a big thank you for working with us this year. [One line abou
 We're closed from [date] and back on [date], and we're already looking forward to 2027 with you.
 
 Have a wonderful Christmas,
-[Your name]</pre><button class="btn" onclick="copyTxt('tpl9',this)">Copy message</button><div class="ai"><h3>AI helper: personalise every thank-you</h3><p class="aip">Paste this into Claude or ChatGPT with your list. Leave out anything private.</p><pre id="ai9">I run a small business in Australia. Below is a list of my best clients or customers, with one thing I remember about working with each of them this year.
+[Your name]</pre><button class="btn" onclick="copyTxt('tpl9',this)">Copy message</button><div class="ai"><h3>AI helper: personalise every thank-you</h3><p class="aisafe"><b>Before you paste anything:</b> check your AI tool\u2019s privacy settings. Some plans can use your chats to improve the AI unless you turn that off, so switch it off or use a business plan for business information. Never paste TFNs, bank or card numbers, passwords, or your customers\u2019 personal details.</p><p class="aip">Paste this into Claude or ChatGPT with your list. Leave out anything private.</p><pre id="ai9">I run a small business in Australia. Below is a list of my best clients or customers, with one thing I remember about working with each of them this year.
 
 Write a short, warm Christmas thank-you message for each one in Australian English, under 70 words, that mentions the thing I noted so it feels personal. Don't sell anything. End each with a line about looking forward to 2027.
 
@@ -419,7 +419,7 @@ Any work booked or quoted before [date] will stay at the current price.
 
 If you have any questions, just reply to this email. We’re looking forward to working with you in 2027.
 
-[Your name]</pre><button class="btn" onclick="copyTxt('tpl10',this)">Copy email</button><div class="ai"><h3>AI helper: tailor the price rise email</h3><p class="aip">Paste this into Claude or ChatGPT with a few details about your business.</p><pre id="ai10">I run a [type of business] in Australia and I'm putting my prices up from [date].
+[Your name]</pre><button class="btn" onclick="copyTxt('tpl10',this)">Copy email</button><div class="ai"><h3>AI helper: tailor the price rise email</h3><p class="aisafe"><b>Before you paste anything:</b> check your AI tool\u2019s privacy settings. Some plans can use your chats to improve the AI unless you turn that off, so switch it off or use a business plan for business information. Never paste TFNs, bank or card numbers, passwords, or your customers\u2019 personal details.</p><p class="aip">Paste this into Claude or ChatGPT with a few details about your business.</p><pre id="ai10">I run a [type of business] in Australia and I'm putting my prices up from [date].
 
 Here are my old and new prices, and the main reasons my costs went up this year:
 [paste here]
@@ -451,7 +451,7 @@ ${inp('c5','Anything else (licences, memberships, tax instalments) ($)','e.g. 15
 <tr><td>Every payday</td><td>Report each pay run through Single Touch Payroll on or before payday, including any you run during the break.</td></tr>
 <tr><td>21 Jan 2027</td><td>December monthly BAS due (monthly lodgers).</td></tr>
 <tr><td>28 Feb 2027</td><td>October to December quarterly BAS due.</td></tr></table><p class="note">These are the standard ATO dates. If a BAS or tax agent lodges for you, your dates may be different, so check with them.</p>
-<h3 style="margin-top:18px">Want 2027 to feel different?</h3><p style="margin:0 0 12px;font-size:14px">If the books took more of your headspace this year than they should have, let’s talk in January. We help established businesses get their books current, connected, checked and clear, without the jargon or the judgement.</p><a class="btn" href="https://meetings-ap1.hubspot.com/auriana?utm_source=sleigh-the-admin&utm_medium=advent&utm_campaign=sleigh-the-admin-2026" target="_blank" rel="noopener">Book a chat with us</a><div class="ai"><h3>AI helper: plan your first money hour of 2027</h3><p class="aip">Paste this into Claude or ChatGPT. Leave out bank details, TFNs and anything private.</p><pre id="ai12">I run a small business in Australia. Below are my rough numbers: what I have in the bank, what's due in January and February, and my average monthly sales.
+<h3 style="margin-top:18px">Want 2027 to feel different?</h3><p style="margin:0 0 12px;font-size:14px">If the books took more of your headspace this year than they should have, let’s talk in January. We help established businesses get their books current, connected, checked and clear, without the jargon or the judgement.</p><a class="btn" href="https://meetings-ap1.hubspot.com/auriana?utm_source=sleigh-the-admin&utm_medium=advent&utm_campaign=sleigh-the-admin-2026" target="_blank" rel="noopener">Book a chat with us</a><div class="ai"><h3>AI helper: plan your first money hour of 2027</h3><p class="aisafe"><b>Before you paste anything:</b> check your AI tool\u2019s privacy settings. Some plans can use your chats to improve the AI unless you turn that off, so switch it off or use a business plan for business information. Never paste TFNs, bank or card numbers, passwords, or your customers\u2019 personal details.</p><p class="aip">Paste this into Claude or ChatGPT. Leave out bank details, TFNs and anything private.</p><pre id="ai12">I run a small business in Australia. Below are my rough numbers: what I have in the bank, what's due in January and February, and my average monthly sales.
 
 Help me plan a one-hour money session for my first week back:
 1. A checklist for the hour, in order.
