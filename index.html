@@ -564,6 +564,7 @@ const CHEERS=["Ooh, a good one.","Unwrapped!","Fresh out of the workshop.","Sant
 {let shown=false;try{shown=localStorage.getItem('bba-party')==='1'}catch(e){}dlg.addEventListener('close',()=>{if(!shown&&DOORS.every((_,k)=>done[k+1])){shown=true;try{localStorage.setItem('bba-party','1')}catch(e){}document.getElementById('party').classList.add('on');for(let q=0;q<4;q++)setTimeout(()=>burst(innerWidth*(.2+.2*q),innerHeight*.4),q*200)}})}
 
 {const g=document.getElementById('gate');let ok=false;try{ok=localStorage.getItem('bba-unlocked')==='1'}catch(e){}
+try{const u=new URLSearchParams(location.search);if(u.get('utm_medium')==='email'&&(u.get('utm_campaign')||'').indexOf('sleigh')===0){ok=true;try{localStorage.setItem('bba-unlocked','1')}catch(e){}}}catch(e){}
 const unlock=()=>{try{localStorage.setItem('bba-unlocked','1')}catch(e){}g.classList.remove('on');document.body.classList.remove('locked');burst(innerWidth/2,innerHeight/3);toast('Welcome to the village! Tap today\'s glowing door.')};
 if(!ok&&!isPreview()){g.classList.add('on');document.body.classList.add('locked')}
 addEventListener('message',e=>{const d=e.data;if(d&&((d.type==='hsFormCallback'&&(d.eventName==='onFormSubmitted'||d.eventName==='onFormSubmit'))||(typeof d==='string'&&d.includes('submission:success'))))setTimeout(unlock,1200)});
